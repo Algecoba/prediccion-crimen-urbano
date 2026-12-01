@@ -1,0 +1,139 @@
+{
+  "version": "2026-11-10",
+  "generado": "2026-11-10 23:50",
+  "tam_celda_m": 500,
+  "epsg_utm": {
+    "Los_Angeles": 32611,
+    "Chicago": 32616,
+    "Nueva_York": 32618
+  },
+  "combinaciones": {
+    "Chicago_atraco": {
+      "metodos": [
+        "B1_historia_train",
+        "rf",
+        "xgb",
+        "stgcn"
+      ],
+      "n_celdas": 2288,
+      "n_franjas_test": 584,
+      "inicio_test": "2024-08-08T00:00:00.000000",
+      "fin_test": "2024-12-31T18:00:00.000000",
+      "delitos_test": 3539.0,
+      "tam_mb": 3.1
+    },
+    "Chicago_hurto": {
+      "metodos": [
+        "B1_historia_train",
+        "rf",
+        "xgb",
+        "stgcn"
+      ],
+      "n_celdas": 2288,
+      "n_franjas_test": 584,
+      "inicio_test": "2024-08-08T00:00:00.000000",
+      "fin_test": "2024-12-31T18:00:00.000000",
+      "delitos_test": 24453.0,
+      "tam_mb": 3.4
+    },
+    "Chicago_robo": {
+      "metodos": [
+        "B1_historia_train",
+        "rf",
+        "xgb",
+        "stgcn"
+      ],
+      "n_celdas": 2288,
+      "n_franjas_test": 584,
+      "inicio_test": "2024-08-08T00:00:00.000000",
+      "fin_test": "2024-12-31T18:00:00.000000",
+      "delitos_test": 3781.0,
+      "tam_mb": 3.3
+    },
+    "Los_Angeles_atraco": {
+      "metodos": [
+        "B1_historia_train",
+        "rf",
+        "xgb",
+        "stgcn"
+      ],
+      "n_celdas": 4429,
+      "n_franjas_test": 486,
+      "inicio_test": "2023-12-31T12:00:00.000000",
+      "fin_test": "2024-04-30T18:00:00.000000",
+      "delitos_test": 2350.0,
+      "tam_mb": 4.0
+    },
+    "Los_Angeles_hurto": {
+      "metodos": [
+        "B1_historia_train",
+        "rf",
+        "xgb",
+        "stgcn"
+      ],
+      "n_celdas": 4429,
+      "n_franjas_test": 584,
+      "inicio_test": "2024-08-08T00:00:00.000000",
+      "fin_test": "2024-12-31T18:00:00.000000",
+      "delitos_test": 11967.0,
+      "tam_mb": 5.9
+    },
+    "Los_Angeles_robo": {
+      "metodos": [
+        "B1_historia_train",
+        "rf",
+        "xgb",
+        "stgcn"
+      ],
+      "n_celdas": 4429,
+      "n_franjas_test": 486,
+      "inicio_test": "2023-12-31T12:00:00.000000",
+      "fin_test": "2024-04-30T18:00:00.000000",
+      "delitos_test": 8443.0,
+      "tam_mb": 5.3
+    },
+    "Nueva_York_atraco": {
+      "metodos": [
+        "B1_historia_train",
+        "rf",
+        "xgb",
+        "stgcn"
+      ],
+      "n_celdas": 2932,
+      "n_franjas_test": 584,
+      "inicio_test": "2024-08-08T00:00:00.000000",
+      "fin_test": "2024-12-31T18:00:00.000000",
+      "delitos_test": 6467.0,
+      "tam_mb": 3.6
+    },
+    "Nueva_York_hurto": {
+      "metodos": [
+        "B1_historia_train",
+        "rf",
+        "xgb",
+        "stgcn"
+      ],
+      "n_celdas": 2932,
+      "n_franjas_test": 584,
+      "inicio_test": "2024-08-08T00:00:00.000000",
+      "fin_test": "2024-12-31T18:00:00.000000",
+      "delitos_test": 63717.0,
+      "tam_mb": 4.4
+    },
+    "Nueva_York_robo": {
+      "metodos": [
+        "B1_historia_train",
+        "rf",
+        "xgb",
+        "stgcn"
+      ],
+      "n_celdas": 2932,
+      "n_franjas_test": 584,
+      "inicio_test": "2024-08-08T00:00:00.000000",
+      "fin_test": "2024-12-31T18:00:00.000000",
+      "delitos_test": 11075.0,
+      "tam_mb": 4.1
+    }
+  },
+  "fuente": "cachés de outputs/cache_franjas (notebook 11) y CSV prospectivos"
+}

@@ -1,0 +1,1513 @@
+ciudad,modalidad,dia,hora,n,indice_densidad
+Los Angeles,hurto,Lunes,0,1129,1.0411755987506244
+Los Angeles,hurto,Lunes,1,476,0.4389721744953917
+Los Angeles,hurto,Lunes,2,336,0.3098627114085118
+Los Angeles,hurto,Lunes,3,304,0.2803519769886535
+Los Angeles,hurto,Lunes,4,279,0.2572967157231392
+Los Angeles,hurto,Lunes,5,333,0.30709608005665007
+Los Angeles,hurto,Lunes,6,791,0.7294684664408715
+Los Angeles,hurto,Lunes,7,782,0.7211685723852864
+Los Angeles,hurto,Lunes,8,1260,1.161985167781919
+Los Angeles,hurto,Lunes,9,1317,1.2145511634672916
+Los Angeles,hurto,Lunes,10,1500,1.383315675930856
+Los Angeles,hurto,Lunes,11,1559,1.4377260925174697
+Los Angeles,hurto,Lunes,12,3007,2.773086825016056
+Los Angeles,hurto,Lunes,13,1741,1.6055683945304138
+Los Angeles,hurto,Lunes,14,1616,1.4902920882028425
+Los Angeles,hurto,Lunes,15,1620,1.4939809300053246
+Los Angeles,hurto,Lunes,16,1539,1.4192818835050585
+Los Angeles,hurto,Lunes,17,1572,1.4497148283755372
+Los Angeles,hurto,Lunes,18,1377,1.269883790504526
+Los Angeles,hurto,Lunes,19,1106,1.0199647583863514
+Los Angeles,hurto,Lunes,20,943,0.8696444549351983
+Los Angeles,hurto,Lunes,21,715,0.6593804721937082
+Los Angeles,hurto,Lunes,22,490,0.4518831208040797
+Los Angeles,hurto,Lunes,23,427,0.39378386241498375
+Los Angeles,hurto,Martes,0,1150,1.0605420182136565
+Los Angeles,hurto,Martes,1,429,0.3956282833162249
+Los Angeles,hurto,Martes,2,266,0.24530797986507183
+Los Angeles,hurto,Martes,3,234,0.21579724544521356
+Los Angeles,hurto,Martes,4,263,0.24254134851321013
+Los Angeles,hurto,Martes,5,307,0.2831186083405152
+Los Angeles,hurto,Martes,6,692,0.638169631829435
+Los Angeles,hurto,Martes,7,756,0.6971911006691516
+Los Angeles,hurto,Martes,8,1170,1.078986227226068
+Los Angeles,hurto,Martes,9,1246,1.1490742214732312
+Los Angeles,hurto,Martes,10,1531,1.4119041999000939
+Los Angeles,hurto,Martes,11,1575,1.452481459727399
+Los Angeles,hurto,Martes,12,3019,2.784153350423503
+Los Angeles,hurto,Martes,13,1643,1.5151917703695978
+Los Angeles,hurto,Martes,14,1663,1.5336359793820094
+Los Angeles,hurto,Martes,15,1677,1.5465469256906972
+Los Angeles,hurto,Martes,16,1540,1.4202040939556788
+Los Angeles,hurto,Martes,17,1475,1.360260414665342
+Los Angeles,hurto,Martes,18,1310,1.2080956903129476
+Los Angeles,hurto,Martes,19,1147,1.0577753868617947
+Los Angeles,hurto,Martes,20,924,0.8521224563734074
+Los Angeles,hurto,Martes,21,713,0.657536051292467
+Los Angeles,hurto,Martes,22,534,0.49246038063138475
+Los Angeles,hurto,Martes,23,440,0.4057725982730512
+Los Angeles,hurto,Miércoles,0,1197,1.1038859093928233
+Los Angeles,hurto,Miércoles,1,429,0.3956282833162249
+Los Angeles,hurto,Miércoles,2,240,0.22133050814893698
+Los Angeles,hurto,Miércoles,3,286,0.26375218887748325
+Los Angeles,hurto,Miércoles,4,250,0.2305526126551427
+Los Angeles,hurto,Miércoles,5,282,0.26006334707500095
+Los Angeles,hurto,Miércoles,6,825,0.7608236217619709
+Los Angeles,hurto,Miércoles,7,761,0.7018021529222543
+Los Angeles,hurto,Miércoles,8,1265,1.166596220035022
+Los Angeles,hurto,Miércoles,9,1203,1.1094191720965465
+Los Angeles,hurto,Miércoles,10,1535,1.4155930417025762
+Los Angeles,hurto,Miércoles,11,1659,1.5299471375795268
+Los Angeles,hurto,Miércoles,12,2978,2.7463427219480594
+Los Angeles,hurto,Miércoles,13,1837,1.6941005977899886
+Los Angeles,hurto,Miércoles,14,1734,1.5991129213760698
+Los Angeles,hurto,Miércoles,15,1709,1.5760576601105556
+Los Angeles,hurto,Miércoles,16,1553,1.4321928298137465
+Los Angeles,hurto,Miércoles,17,1532,1.4128264103507144
+Los Angeles,hurto,Miércoles,18,1445,1.3325941011467248
+Los Angeles,hurto,Miércoles,19,1170,1.078986227226068
+Los Angeles,hurto,Miércoles,20,1048,0.9664765522503582
+Los Angeles,hurto,Miércoles,21,649,0.5985145824527505
+Los Angeles,hurto,Miércoles,22,531,0.4896937492795231
+Los Angeles,hurto,Miércoles,23,439,0.4048503878224306
+Los Angeles,hurto,Jueves,0,1267,1.168440640936263
+Los Angeles,hurto,Jueves,1,478,0.44081659539663287
+Los Angeles,hurto,Jueves,2,333,0.30709608005665007
+Los Angeles,hurto,Jueves,3,288,0.2655966097787244
+Los Angeles,hurto,Jueves,4,265,0.24438576941445125
+Los Angeles,hurto,Jueves,5,301,0.2775853456367918
+Los Angeles,hurto,Jueves,6,946,0.8724110862870599
+Los Angeles,hurto,Jueves,7,713,0.657536051292467
+Los Angeles,hurto,Jueves,8,1141,1.0522421241580713
+Los Angeles,hurto,Jueves,9,1279,1.17950716634371
+Los Angeles,hurto,Jueves,10,1521,1.402682095393888
+Los Angeles,hurto,Jueves,11,1613,1.4875254568509806
+Los Angeles,hurto,Jueves,12,2822,2.602477891651251
+Los Angeles,hurto,Jueves,13,1689,1.557613451098144
+Los Angeles,hurto,Jueves,14,1783,1.6443012334564777
+Los Angeles,hurto,Jueves,15,1753,1.6166349199378607
+Los Angeles,hurto,Jueves,16,1602,1.4773811418941545
+Los Angeles,hurto,Jueves,17,1546,1.4257373566594025
+Los Angeles,hurto,Jueves,18,1302,1.2007180067079832
+Los Angeles,hurto,Jueves,19,1169,1.0780640167754472
+Los Angeles,hurto,Jueves,20,982,0.9056106625094005
+Los Angeles,hurto,Jueves,21,705,0.6501583676875023
+Los Angeles,hurto,Jueves,22,530,0.4887715388289025
+Los Angeles,hurto,Jueves,23,504,0.46479406711276766
+Los Angeles,hurto,Viernes,0,1264,1.1656740095844014
+Los Angeles,hurto,Viernes,1,581,0.5358042718105516
+Los Angeles,hurto,Viernes,2,332,0.3061738696060295
+Los Angeles,hurto,Viernes,3,282,0.26006334707500095
+Los Angeles,hurto,Viernes,4,256,0.23608587535886613
+Los Angeles,hurto,Viernes,5,266,0.24530797986507183
+Los Angeles,hurto,Viernes,6,824,0.7599014113113502
+Los Angeles,hurto,Viernes,7,661,0.6095811078601973
+Los Angeles,hurto,Viernes,8,1263,1.164751799133781
+Los Angeles,hurto,Viernes,9,1251,1.153685273726334
+Los Angeles,hurto,Viernes,10,1655,1.5262582957770445
+Los Angeles,hurto,Viernes,11,1673,1.5428580838882149
+Los Angeles,hurto,Viernes,12,3108,2.8662300805287337
+Los Angeles,hurto,Viernes,13,1798,1.6581343902157863
+Los Angeles,hurto,Viernes,14,1892,1.7448221725741198
+Los Angeles,hurto,Viernes,15,1957,1.804765851864457
+Los Angeles,hurto,Viernes,16,1736,1.600957342277311
+Los Angeles,hurto,Viernes,17,1663,1.5336359793820094
+Los Angeles,hurto,Viernes,18,1468,1.353804941510998
+Los Angeles,hurto,Viernes,19,1292,1.1914959022017775
+Los Angeles,hurto,Viernes,20,1067,0.983998550812149
+Los Angeles,hurto,Viernes,21,868,0.8004786711386555
+Los Angeles,hurto,Viernes,22,727,0.670446997601155
+Los Angeles,hurto,Viernes,23,831,0.7663568844656943
+Los Angeles,hurto,Sábado,0,1310,1.2080956903129476
+Los Angeles,hurto,Sábado,1,850,0.7838788830274852
+Los Angeles,hurto,Sábado,2,449,0.41407249232863624
+Los Angeles,hurto,Sábado,3,367,0.3384512353777495
+Los Angeles,hurto,Sábado,4,246,0.2268637708526604
+Los Angeles,hurto,Sábado,5,309,0.28496302924175637
+Los Angeles,hurto,Sábado,6,757,0.698113311119772
+Los Angeles,hurto,Sábado,7,597,0.5505596390204808
+Los Angeles,hurto,Sábado,8,1017,0.9378880282811205
+Los Angeles,hurto,Sábado,9,975,0.8991551893550565
+Los Angeles,hurto,Sábado,10,1363,1.256972844195838
+Los Angeles,hurto,Sábado,11,1550,1.4294261984618848
+Los Angeles,hurto,Sábado,12,2662,2.4549242195519594
+Los Angeles,hurto,Sábado,13,1534,1.4146708312519556
+Los Angeles,hurto,Sábado,14,1578,1.455248091079261
+Los Angeles,hurto,Sábado,15,1540,1.4202040939556788
+Los Angeles,hurto,Sábado,16,1449,1.3362829429492071
+Los Angeles,hurto,Sábado,17,1472,1.3574937833134801
+Los Angeles,hurto,Sábado,18,1359,1.2532840023933558
+Los Angeles,hurto,Sábado,19,1172,1.0808306481273091
+Los Angeles,hurto,Sábado,20,1102,1.016275916583869
+Los Angeles,hurto,Sábado,21,855,0.788489935280588
+Los Angeles,hurto,Sábado,22,794,0.7322350977927332
+Los Angeles,hurto,Sábado,23,878,0.8097007756448612
+Los Angeles,hurto,Domingo,0,1195,1.1020414884915821
+Los Angeles,hurto,Domingo,1,793,0.7313128873421126
+Los Angeles,hurto,Domingo,2,438,0.40392817737181
+Los Angeles,hurto,Domingo,3,343,0.31631818456285576
+Los Angeles,hurto,Domingo,4,283,0.2609855575256215
+Los Angeles,hurto,Domingo,5,235,0.21671945589583413
+Los Angeles,hurto,Domingo,6,711,0.6556916303912258
+Los Angeles,hurto,Domingo,7,567,0.5228933255018636
+Los Angeles,hurto,Domingo,8,922,0.8502780354721662
+Los Angeles,hurto,Domingo,9,913,0.8419781414165812
+Los Angeles,hurto,Domingo,10,1130,1.042097809201245
+Los Angeles,hurto,Domingo,11,1210,1.1158746452508905
+Los Angeles,hurto,Domingo,12,2283,2.105406458766763
+Los Angeles,hurto,Domingo,13,1266,1.1675184304856425
+Los Angeles,hurto,Domingo,14,1398,1.289250209967558
+Los Angeles,hurto,Domingo,15,1322,1.2191622157203945
+Los Angeles,hurto,Domingo,16,1297,1.1961069544548804
+Los Angeles,hurto,Domingo,17,1249,1.151840852825093
+Los Angeles,hurto,Domingo,18,1129,1.0411755987506244
+Los Angeles,hurto,Domingo,19,980,0.9037662416081594
+Los Angeles,hurto,Domingo,20,867,0.7995564606880349
+Los Angeles,hurto,Domingo,21,719,0.6630693139961904
+Los Angeles,hurto,Domingo,22,537,0.49522701198324653
+Los Angeles,hurto,Domingo,23,472,0.43528333269290936
+Los Angeles,robo,Lunes,0,458,0.8238203835158834
+Los Angeles,robo,Lunes,1,475,0.8543988693669097
+Los Angeles,robo,Lunes,2,516,0.9281469823017378
+Los Angeles,robo,Lunes,3,510,0.9173545755307873
+Los Angeles,robo,Lunes,4,473,0.8508014004432596
+Los Angeles,robo,Lunes,5,412,0.7410785982719301
+Los Angeles,robo,Lunes,6,323,0.5809912311694986
+Los Angeles,robo,Lunes,7,327,0.5881861690167989
+Los Angeles,robo,Lunes,8,389,0.6997077056499534
+Los Angeles,robo,Lunes,9,357,0.642148202871551
+Los Angeles,robo,Lunes,10,442,0.7950406321266823
+Los Angeles,robo,Lunes,11,425,0.764462146275656
+Los Angeles,robo,Lunes,12,604,1.0864356149423442
+Los Angeles,robo,Lunes,13,396,0.7122988468827289
+Los Angeles,robo,Lunes,14,449,0.8076317733594578
+Los Angeles,robo,Lunes,15,487,0.8759836829088107
+Los Angeles,robo,Lunes,16,555,0.9982976263129155
+Los Angeles,robo,Lunes,17,752,1.3526483152924549
+Los Angeles,robo,Lunes,18,874,1.572093919635114
+Los Angeles,robo,Lunes,19,799,1.4371888349982336
+Los Angeles,robo,Lunes,20,785,1.4120065525326821
+Los Angeles,robo,Lunes,21,702,1.2627115922012013
+Los Angeles,robo,Lunes,22,627,1.1278065075643209
+Los Angeles,robo,Lunes,23,534,0.9605242026145889
+Los Angeles,robo,Martes,0,407,0.7320849259628048
+Los Angeles,robo,Martes,1,426,0.7662608807374811
+Los Angeles,robo,Martes,2,422,0.7590659428901808
+Los Angeles,robo,Martes,3,506,0.910159637683487
+Los Angeles,robo,Martes,4,492,0.884977355217936
+Los Angeles,robo,Martes,5,336,0.6043747791732246
+Los Angeles,robo,Martes,6,309,0.5558089487039476
+Los Angeles,robo,Martes,7,313,0.5630038865512479
+Los Angeles,robo,Martes,8,356,0.640349468409726
+Los Angeles,robo,Martes,9,390,0.7015064401117785
+Los Angeles,robo,Martes,10,431,0.7752545530466064
+Los Angeles,robo,Martes,11,420,0.7554684739665307
+Los Angeles,robo,Martes,12,580,1.0432659878585424
+Los Angeles,robo,Martes,13,388,0.6979089711881283
+Los Angeles,robo,Martes,14,474,0.8526001349050847
+Los Angeles,robo,Martes,15,484,0.8705874795233353
+Los Angeles,robo,Martes,16,582,1.0468634567821926
+Los Angeles,robo,Martes,17,759,1.3652394565252304
+Los Angeles,robo,Martes,18,960,1.7267850833520701
+Los Angeles,robo,Martes,19,880,1.5828863264060644
+Los Angeles,robo,Martes,20,859,1.5451129027077377
+Los Angeles,robo,Martes,21,679,1.2213406995792246
+Los Angeles,robo,Martes,22,671,1.206950823884624
+Los Angeles,robo,Martes,23,504,0.9065621687598368
+Los Angeles,robo,Miércoles,0,466,0.8382102592104841
+Los Angeles,robo,Miércoles,1,379,0.6817203610317026
+Los Angeles,robo,Miércoles,2,396,0.7122988468827289
+Los Angeles,robo,Miércoles,3,513,0.9227507789162626
+Los Angeles,robo,Miércoles,4,456,0.8202229145922333
+Los Angeles,robo,Miércoles,5,334,0.6007773102495744
+Los Angeles,robo,Miércoles,6,313,0.5630038865512479
+Los Angeles,robo,Miércoles,7,359,0.6457456717952013
+Los Angeles,robo,Miércoles,8,401,0.7212925191918542
+Los Angeles,robo,Miércoles,9,396,0.7122988468827289
+Los Angeles,robo,Miércoles,10,441,0.7932418976648572
+Los Angeles,robo,Miércoles,11,455,0.8184241801304082
+Los Angeles,robo,Miércoles,12,612,1.1008254906369446
+Los Angeles,robo,Miércoles,13,414,0.7446760671955803
+Los Angeles,robo,Miércoles,14,472,0.8490026659814345
+Los Angeles,robo,Miércoles,15,575,1.0342723155494171
+Los Angeles,robo,Miércoles,16,609,1.0954292872514695
+Los Angeles,robo,Miércoles,17,824,1.4821571965438602
+Los Angeles,robo,Miércoles,18,997,1.7933382584395976
+Los Angeles,robo,Miércoles,19,907,1.6314521568753413
+Los Angeles,robo,Miércoles,20,856,1.5397166993222624
+Los Angeles,robo,Miércoles,21,808,1.4533774451546588
+Los Angeles,robo,Miércoles,22,709,1.2753027334339768
+Los Angeles,robo,Miércoles,23,515,0.9263482478399127
+Los Angeles,robo,Jueves,0,439,0.7896444287412071
+Los Angeles,robo,Jueves,1,405,0.7284874570391545
+Los Angeles,robo,Jueves,2,455,0.8184241801304082
+Los Angeles,robo,Jueves,3,540,0.9713166093855395
+Los Angeles,robo,Jueves,4,468,0.8418077281341342
+Los Angeles,robo,Jueves,5,400,0.7194937847300292
+Los Angeles,robo,Jueves,6,303,0.5450165419329971
+Los Angeles,robo,Jueves,7,333,0.5989785757877493
+Los Angeles,robo,Jueves,8,435,0.7824494908939068
+Los Angeles,robo,Jueves,9,363,0.6529406096425016
+Los Angeles,robo,Jueves,10,442,0.7950406321266823
+Los Angeles,robo,Jueves,11,426,0.7662608807374811
+Los Angeles,robo,Jueves,12,614,1.1044229595605948
+Los Angeles,robo,Jueves,13,470,0.8454051970577844
+Los Angeles,robo,Jueves,14,495,0.8903735586034112
+Los Angeles,robo,Jueves,15,540,0.9713166093855395
+Los Angeles,robo,Jueves,16,646,1.1619824623389972
+Los Angeles,robo,Jueves,17,827,1.4875533999293353
+Los Angeles,robo,Jueves,18,1005,1.8077281341341986
+Los Angeles,robo,Jueves,19,984,1.769954710435872
+Los Angeles,robo,Jueves,20,939,1.6890116596537434
+Los Angeles,robo,Jueves,21,702,1.2627115922012013
+Los Angeles,robo,Jueves,22,737,1.325667298365079
+Los Angeles,robo,Jueves,23,574,1.032473581087592
+Los Angeles,robo,Viernes,0,458,0.8238203835158834
+Los Angeles,robo,Viernes,1,463,0.8328140558250089
+Los Angeles,robo,Viernes,2,485,0.8723862139851604
+Los Angeles,robo,Viernes,3,515,0.9263482478399127
+Los Angeles,robo,Viernes,4,457,0.8220216490540584
+Los Angeles,robo,Viernes,5,365,0.6565380785661517
+Los Angeles,robo,Viernes,6,316,0.5684000899367231
+Los Angeles,robo,Viernes,7,314,0.564802621013073
+Los Angeles,robo,Viernes,8,399,0.7176950502682041
+Los Angeles,robo,Viernes,9,385,0.6925127678026531
+Los Angeles,robo,Viernes,10,526,0.9461343269199884
+Los Angeles,robo,Viernes,11,481,0.8651912761378601
+Los Angeles,robo,Viernes,12,773,1.3904217389907814
+Los Angeles,robo,Viernes,13,520,0.935341920149038
+Los Angeles,robo,Viernes,14,629,1.1314039764879709
+Los Angeles,robo,Viernes,15,799,1.4371888349982336
+Los Angeles,robo,Viernes,16,809,1.4551761796164842
+Los Angeles,robo,Viernes,17,1072,1.9282433430764783
+Los Angeles,robo,Viernes,18,1123,2.019978800629557
+Los Angeles,robo,Viernes,19,1063,1.9120547329200528
+Los Angeles,robo,Viernes,20,1031,1.8544952301416502
+Los Angeles,robo,Viernes,21,917,1.649439501493592
+Los Angeles,robo,Viernes,22,916,1.6476407670317668
+Los Angeles,robo,Viernes,23,767,1.379629332219831
+Los Angeles,robo,Sábado,0,587,1.055857129091318
+Los Angeles,robo,Sábado,1,521,0.937140654610863
+Los Angeles,robo,Sábado,2,494,0.8885748241415862
+Los Angeles,robo,Sábado,3,533,0.9587254681527639
+Los Angeles,robo,Sábado,4,452,0.813027976744933
+Los Angeles,robo,Sábado,5,340,0.6115697170205249
+Los Angeles,robo,Sábado,6,307,0.5522114797802974
+Los Angeles,robo,Sábado,7,250,0.4496836154562683
+Los Angeles,robo,Sábado,8,310,0.5576076831657727
+Los Angeles,robo,Sábado,9,336,0.6043747791732246
+Los Angeles,robo,Sábado,10,453,0.8148267112067581
+Los Angeles,robo,Sábado,11,457,0.8220216490540584
+Los Angeles,robo,Sábado,12,659,1.185366010342723
+Los Angeles,robo,Sábado,13,470,0.8454051970577844
+Los Angeles,robo,Sábado,14,573,1.030674846625767
+Los Angeles,robo,Sábado,15,584,1.0504609257058426
+Los Angeles,robo,Sábado,16,666,1.1979571515754985
+Los Angeles,robo,Sábado,17,747,1.3436546429833296
+Los Angeles,robo,Sábado,18,876,1.575691388558764
+Los Angeles,robo,Sábado,19,778,1.3994154112999069
+Los Angeles,robo,Sábado,20,875,1.573892654096939
+Los Angeles,robo,Sábado,21,772,1.3886230045289565
+Los Angeles,robo,Sábado,22,871,1.5666977162496387
+Los Angeles,robo,Sábado,23,701,1.2609128577393762
+Los Angeles,robo,Domingo,0,531,0.9551279992291137
+Los Angeles,robo,Domingo,1,552,0.9929014229274403
+Los Angeles,robo,Domingo,2,506,0.910159637683487
+Los Angeles,robo,Domingo,3,541,0.9731153438473645
+Los Angeles,robo,Domingo,4,497,0.8939710275270614
+Los Angeles,robo,Domingo,5,377,0.6781228921080525
+Los Angeles,robo,Domingo,6,284,0.5108405871583208
+Los Angeles,robo,Domingo,7,252,0.4532810843799184
+Los Angeles,robo,Domingo,8,299,0.5378216040856969
+Los Angeles,robo,Domingo,9,293,0.5270291973147464
+Los Angeles,robo,Domingo,10,449,0.8076317733594578
+Los Angeles,robo,Domingo,11,405,0.7284874570391545
+Los Angeles,robo,Domingo,12,604,1.0864356149423442
+Los Angeles,robo,Domingo,13,416,0.7482735361192304
+Los Angeles,robo,Domingo,14,476,0.8561976038287348
+Los Angeles,robo,Domingo,15,536,0.9641216715382391
+Los Angeles,robo,Domingo,16,535,0.962322937076414
+Los Angeles,robo,Domingo,17,615,1.1062216940224199
+Los Angeles,robo,Domingo,18,669,1.2033533549609738
+Los Angeles,robo,Domingo,19,656,1.179969806957248
+Los Angeles,robo,Domingo,20,704,1.2663090611248515
+Los Angeles,robo,Domingo,21,677,1.2177432306555744
+Los Angeles,robo,Domingo,22,678,1.2195419651173995
+Los Angeles,robo,Domingo,23,604,1.0864356149423442
+Los Angeles,atraco,Lunes,0,139,0.8155055002619173
+Los Angeles,atraco,Lunes,1,149,0.8741749607124149
+Los Angeles,atraco,Lunes,2,137,0.8037716081718177
+Los Angeles,atraco,Lunes,3,94,0.5514929282346779
+Los Angeles,atraco,Lunes,4,95,0.5573598742797276
+Los Angeles,atraco,Lunes,5,78,0.4576217915138816
+Los Angeles,atraco,Lunes,6,83,0.48695652173913045
+Los Angeles,atraco,Lunes,7,96,0.5632268203247773
+Los Angeles,atraco,Lunes,8,105,0.6160293347302253
+Los Angeles,atraco,Lunes,9,109,0.6394971189104244
+Los Angeles,atraco,Lunes,10,148,0.8683080146673651
+Los Angeles,atraco,Lunes,11,163,0.9563122053431116
+Los Angeles,atraco,Lunes,12,203,1.1909900471451023
+Los Angeles,atraco,Lunes,13,198,1.1616553169198534
+Los Angeles,atraco,Lunes,14,226,1.3259298061812468
+Los Angeles,atraco,Lunes,15,259,1.519539025667889
+Los Angeles,atraco,Lunes,16,253,1.4843373493975902
+Los Angeles,atraco,Lunes,17,237,1.390466212676794
+Los Angeles,atraco,Lunes,18,221,1.2965950759559979
+Los Angeles,atraco,Lunes,19,250,1.466736511262441
+Los Angeles,atraco,Lunes,20,233,1.366998428496595
+Los Angeles,atraco,Lunes,21,221,1.2965950759559979
+Los Angeles,atraco,Lunes,22,207,1.2144578313253012
+Los Angeles,atraco,Lunes,23,179,1.0501833420639077
+Los Angeles,atraco,Martes,0,136,0.7979046621267679
+Los Angeles,atraco,Martes,1,136,0.7979046621267679
+Los Angeles,atraco,Martes,2,113,0.6629649030906234
+Los Angeles,atraco,Martes,3,98,0.5749607124148769
+Los Angeles,atraco,Martes,4,92,0.5397590361445783
+Los Angeles,atraco,Martes,5,64,0.37548454688318494
+Los Angeles,atraco,Martes,6,69,0.4048192771084338
+Los Angeles,atraco,Martes,7,83,0.48695652173913045
+Los Angeles,atraco,Martes,8,104,0.6101623886851755
+Los Angeles,atraco,Martes,9,135,0.7920377160817182
+Los Angeles,atraco,Martes,10,145,0.8507071765322157
+Los Angeles,atraco,Martes,11,155,0.9093766369827134
+Los Angeles,atraco,Martes,12,184,1.0795180722891566
+Los Angeles,atraco,Martes,13,182,1.067784180199057
+Los Angeles,atraco,Martes,14,215,1.2613933996856994
+Los Angeles,atraco,Martes,15,265,1.5547407019381876
+Los Angeles,atraco,Martes,16,243,1.4256678889470926
+Los Angeles,atraco,Martes,17,264,1.5488737558931378
+Los Angeles,atraco,Martes,18,209,1.2261917234154007
+Los Angeles,atraco,Martes,19,225,1.320062860136197
+Los Angeles,atraco,Martes,20,220,1.290728129910948
+Los Angeles,atraco,Martes,21,220,1.290728129910948
+Los Angeles,atraco,Martes,22,185,1.0853850183342064
+Los Angeles,atraco,Martes,23,175,1.0267155578837086
+Los Angeles,atraco,Miércoles,0,134,0.7861707700366684
+Los Angeles,atraco,Miércoles,1,111,0.6512310110005238
+Los Angeles,atraco,Miércoles,2,117,0.6864326872708224
+Los Angeles,atraco,Miércoles,3,76,0.44588789942378204
+Los Angeles,atraco,Miércoles,4,85,0.49869041382922996
+Los Angeles,atraco,Miércoles,5,76,0.44588789942378204
+Los Angeles,atraco,Miércoles,6,80,0.4693556836039811
+Los Angeles,atraco,Miércoles,7,69,0.4048192771084338
+Los Angeles,atraco,Miércoles,8,105,0.6160293347302253
+Los Angeles,atraco,Miércoles,9,124,0.7275013095861708
+Los Angeles,atraco,Miércoles,10,151,0.8859088528025144
+Los Angeles,atraco,Miércoles,11,172,1.0091147197485595
+Los Angeles,atraco,Miércoles,12,200,1.173389209009953
+Los Angeles,atraco,Miércoles,13,190,1.114719748559455
+Los Angeles,atraco,Miércoles,14,221,1.2965950759559979
+Los Angeles,atraco,Miércoles,15,247,1.449135673127292
+Los Angeles,atraco,Miércoles,16,237,1.390466212676794
+Los Angeles,atraco,Miércoles,17,234,1.3728653745416448
+Los Angeles,atraco,Miércoles,18,238,1.3963331587218437
+Los Angeles,atraco,Miércoles,19,229,1.343530644316396
+Los Angeles,atraco,Miércoles,20,224,1.3141959140911472
+Los Angeles,atraco,Miércoles,21,223,1.3083289680460974
+Los Angeles,atraco,Miércoles,22,192,1.1264536406495547
+Los Angeles,atraco,Miércoles,23,183,1.0736511262441069
+Los Angeles,atraco,Jueves,0,135,0.7920377160817182
+Los Angeles,atraco,Jueves,1,147,0.8624410686223154
+Los Angeles,atraco,Jueves,2,91,0.5338920900995285
+Los Angeles,atraco,Jueves,3,100,0.5866946045049765
+Los Angeles,atraco,Jueves,4,78,0.4576217915138816
+Los Angeles,atraco,Jueves,5,76,0.44588789942378204
+Los Angeles,atraco,Jueves,6,56,0.3285489785227868
+Los Angeles,atraco,Jueves,7,70,0.4106862231534835
+Los Angeles,atraco,Jueves,8,108,0.6336301728653745
+Los Angeles,atraco,Jueves,9,126,0.7392352016762702
+Los Angeles,atraco,Jueves,10,139,0.8155055002619173
+Los Angeles,atraco,Jueves,11,165,0.9680460974332111
+Los Angeles,atraco,Jueves,12,197,1.1557883708748036
+Los Angeles,atraco,Jueves,13,188,1.1029858564693558
+Los Angeles,atraco,Jueves,14,189,1.1088528025144055
+Los Angeles,atraco,Jueves,15,255,1.49607124148769
+Los Angeles,atraco,Jueves,16,252,1.4784704033525404
+Los Angeles,atraco,Jueves,17,246,1.4432687270822422
+Los Angeles,atraco,Jueves,18,233,1.366998428496595
+Los Angeles,atraco,Jueves,19,213,1.2496595075955996
+Los Angeles,atraco,Jueves,20,221,1.2965950759559979
+Los Angeles,atraco,Jueves,21,187,1.0971189104243058
+Los Angeles,atraco,Jueves,22,214,1.2555264536406496
+Los Angeles,atraco,Jueves,23,195,1.144054478784704
+Los Angeles,atraco,Viernes,0,150,0.8800419067574647
+Los Angeles,atraco,Viernes,1,137,0.8037716081718177
+Los Angeles,atraco,Viernes,2,127,0.7451021477213201
+Los Angeles,atraco,Viernes,3,119,0.6981665793609219
+Los Angeles,atraco,Viernes,4,89,0.522158198009429
+Los Angeles,atraco,Viernes,5,86,0.5045573598742797
+Los Angeles,atraco,Viernes,6,54,0.31681508643268724
+Los Angeles,atraco,Viernes,7,71,0.4165531691985333
+Los Angeles,atraco,Viernes,8,99,0.5808276584599267
+Los Angeles,atraco,Viernes,9,121,0.7099004714510215
+Los Angeles,atraco,Viernes,10,152,0.8917757988475641
+Los Angeles,atraco,Viernes,11,176,1.0325825039287586
+Los Angeles,atraco,Viernes,12,207,1.2144578313253012
+Los Angeles,atraco,Viernes,13,211,1.2379256155055003
+Los Angeles,atraco,Viernes,14,200,1.173389209009953
+Los Angeles,atraco,Viernes,15,224,1.3141959140911472
+Los Angeles,atraco,Viernes,16,249,1.4608695652173913
+Los Angeles,atraco,Viernes,17,248,1.4550026191723415
+Los Angeles,atraco,Viernes,18,273,1.6016762702985856
+Los Angeles,atraco,Viernes,19,246,1.4432687270822422
+Los Angeles,atraco,Viernes,20,272,1.5958093242535358
+Los Angeles,atraco,Viernes,21,234,1.3728653745416448
+Los Angeles,atraco,Viernes,22,228,1.3376636982713461
+Los Angeles,atraco,Viernes,23,226,1.3259298061812468
+Los Angeles,atraco,Sábado,0,185,1.0853850183342064
+Los Angeles,atraco,Sábado,1,206,1.2085908852802516
+Los Angeles,atraco,Sábado,2,199,1.1675222629649031
+Los Angeles,atraco,Sábado,3,150,0.8800419067574647
+Los Angeles,atraco,Sábado,4,118,0.6922996333158722
+Los Angeles,atraco,Sábado,5,105,0.6160293347302253
+Los Angeles,atraco,Sábado,6,69,0.4048192771084338
+Los Angeles,atraco,Sábado,7,74,0.43415400733368253
+Los Angeles,atraco,Sábado,8,95,0.5573598742797276
+Los Angeles,atraco,Sábado,9,106,0.621896280775275
+Los Angeles,atraco,Sábado,10,145,0.8507071765322157
+Los Angeles,atraco,Sábado,11,167,0.9797799895233106
+Los Angeles,atraco,Sábado,12,204,1.1968569931901518
+Los Angeles,atraco,Sábado,13,200,1.173389209009953
+Los Angeles,atraco,Sábado,14,226,1.3259298061812468
+Los Angeles,atraco,Sábado,15,195,1.144054478784704
+Los Angeles,atraco,Sábado,16,214,1.2555264536406496
+Los Angeles,atraco,Sábado,17,234,1.3728653745416448
+Los Angeles,atraco,Sábado,18,218,1.2789942378208488
+Los Angeles,atraco,Sábado,19,227,1.3317967522262966
+Los Angeles,atraco,Sábado,20,252,1.4784704033525404
+Los Angeles,atraco,Sábado,21,220,1.290728129910948
+Los Angeles,atraco,Sábado,22,225,1.320062860136197
+Los Angeles,atraco,Sábado,23,264,1.5488737558931378
+Los Angeles,atraco,Domingo,0,166,0.9739130434782609
+Los Angeles,atraco,Domingo,1,240,1.4080670508119435
+Los Angeles,atraco,Domingo,2,216,1.267260345730749
+Los Angeles,atraco,Domingo,3,169,0.9915138816134103
+Los Angeles,atraco,Domingo,4,125,0.7333682556312205
+Los Angeles,atraco,Domingo,5,123,0.7216343635411211
+Los Angeles,atraco,Domingo,6,75,0.44002095337873237
+Los Angeles,atraco,Domingo,7,62,0.3637506547930854
+Los Angeles,atraco,Domingo,8,80,0.4693556836039811
+Los Angeles,atraco,Domingo,9,116,0.6805657412257727
+Los Angeles,atraco,Domingo,10,149,0.8741749607124149
+Los Angeles,atraco,Domingo,11,173,1.0149816657936093
+Los Angeles,atraco,Domingo,12,235,1.3787323205866946
+Los Angeles,atraco,Domingo,13,181,1.0619172341540073
+Los Angeles,atraco,Domingo,14,201,1.1792561550550027
+Los Angeles,atraco,Domingo,15,221,1.2965950759559979
+Los Angeles,atraco,Domingo,16,204,1.1968569931901518
+Los Angeles,atraco,Domingo,17,234,1.3728653745416448
+Los Angeles,atraco,Domingo,18,230,1.3493975903614457
+Los Angeles,atraco,Domingo,19,230,1.3493975903614457
+Los Angeles,atraco,Domingo,20,236,1.3845992666317444
+Los Angeles,atraco,Domingo,21,258,1.5136720796228391
+Los Angeles,atraco,Domingo,22,223,1.3083289680460974
+Los Angeles,atraco,Domingo,23,192,1.1264536406495547
+Chicago,hurto,Lunes,0,1826,1.458889549399596
+Chicago,hurto,Lunes,1,629,0.5025419094043514
+Chicago,hurto,Lunes,2,582,0.4649910831054571
+Chicago,hurto,Lunes,3,524,0.41865176554511946
+Chicago,hurto,Lunes,4,497,0.39708001426703127
+Chicago,hurto,Lunes,5,499,0.3986779217691119
+Chicago,hurto,Lunes,6,590,0.47138271311377955
+Chicago,hurto,Lunes,7,823,0.6575389371061704
+Chicago,hurto,Lunes,8,1125,0.8988229699203424
+Chicago,hurto,Lunes,9,1300,1.0386398763523956
+Chicago,hurto,Lunes,10,1404,1.1217310664605873
+Chicago,hurto,Lunes,11,1413,1.1289216502199502
+Chicago,hurto,Lunes,12,2052,1.6394530971347046
+Chicago,hurto,Lunes,13,1606,1.2831197241707288
+Chicago,hurto,Lunes,14,1713,1.3686077755320414
+Chicago,hurto,Lunes,15,1731,1.382988943050767
+Chicago,hurto,Lunes,16,1718,1.3726025442872427
+Chicago,hurto,Lunes,17,1821,1.4548947806443941
+Chicago,hurto,Lunes,18,1765,1.4101533705861373
+Chicago,hurto,Lunes,19,1571,1.2551563428843182
+Chicago,hurto,Lunes,20,1293,1.0330472000951136
+Chicago,hurto,Lunes,21,1146,0.9156009986921888
+Chicago,hurto,Lunes,22,974,0.7781809535132564
+Chicago,hurto,Lunes,23,774,0.6183902033051956
+Chicago,hurto,Martes,0,1668,1.3326548567352279
+Chicago,hurto,Martes,1,588,0.469784805611699
+Chicago,hurto,Martes,2,528,0.42184758054928073
+Chicago,hurto,Martes,3,519,0.41465699678991796
+Chicago,hurto,Martes,4,475,0.3795030317441446
+Chicago,hurto,Martes,5,448,0.3579312804660563
+Chicago,hurto,Martes,6,554,0.44262037807632865
+Chicago,hurto,Martes,7,858,0.6855023183925811
+Chicago,hurto,Martes,8,1125,0.8988229699203424
+Chicago,hurto,Martes,9,1301,1.0394388301034359
+Chicago,hurto,Martes,10,1479,1.18165259778861
+Chicago,hurto,Martes,11,1515,1.2104149328260612
+Chicago,hurto,Martes,12,2085,1.6658185709190345
+Chicago,hurto,Martes,13,1700,1.3582213767685176
+Chicago,hurto,Martes,14,1717,1.3718035905362025
+Chicago,hurto,Martes,15,1872,1.4956414219474499
+Chicago,hurto,Martes,16,1824,1.457291641897515
+Chicago,hurto,Martes,17,1917,1.5315943407442634
+Chicago,hurto,Martes,18,1923,1.5363880632505054
+Chicago,hurto,Martes,19,1695,1.3542266080133158
+Chicago,hurto,Martes,20,1429,1.141704910236595
+Chicago,hurto,Martes,21,1129,0.9020187849245037
+Chicago,hurto,Martes,22,946,0.7558102484841279
+Chicago,hurto,Martes,23,732,0.5848341457615027
+Chicago,hurto,Miércoles,0,1749,1.3973701105694922
+Chicago,hurto,Miércoles,1,576,0.4601973605992153
+Chicago,hurto,Miércoles,2,549,0.4386256093211271
+Chicago,hurto,Miércoles,3,471,0.37630721673998335
+Chicago,hurto,Miércoles,4,480,0.3834978004993461
+Chicago,hurto,Miércoles,5,449,0.35873023421709666
+Chicago,hurto,Miércoles,6,668,0.5337011056949234
+Chicago,hurto,Miércoles,7,850,0.6791106883842588
+Chicago,hurto,Miércoles,8,1144,0.9140030911901081
+Chicago,hurto,Miércoles,9,1324,1.057814766377363
+Chicago,hurto,Miércoles,10,1422,1.1361122339793128
+Chicago,hurto,Miércoles,11,1555,1.2423730828676733
+Chicago,hurto,Miércoles,12,2048,1.6362572821305434
+Chicago,hurto,Miércoles,13,1735,1.386184758054928
+Chicago,hurto,Miércoles,14,1858,1.4844560694328857
+Chicago,hurto,Miércoles,15,1920,1.5339912019973845
+Chicago,hurto,Miércoles,16,1801,1.4389157056235882
+Chicago,hurto,Miércoles,17,1904,1.5212079419807396
+Chicago,hurto,Miércoles,18,1935,1.545975508262989
+Chicago,hurto,Miércoles,19,1684,1.3454381167518725
+Chicago,hurto,Miércoles,20,1400,1.1185352514564262
+Chicago,hurto,Miércoles,21,1169,0.9339769349661158
+Chicago,hurto,Miércoles,22,1051,0.8397003923433599
+Chicago,hurto,Miércoles,23,780,0.6231839258114374
+Chicago,hurto,Jueves,0,1699,1.3574224230174772
+Chicago,hurto,Jueves,1,583,0.46579003685649745
+Chicago,hurto,Jueves,2,537,0.42903816430864344
+Chicago,hurto,Jueves,3,536,0.42823921055760317
+Chicago,hurto,Jueves,4,466,0.3723124479847818
+Chicago,hurto,Jueves,5,438,0.34994174295565333
+Chicago,hurto,Jueves,6,548,0.43782665557008676
+Chicago,hurto,Jueves,7,912,0.7286458209487575
+Chicago,hurto,Jueves,8,1060,0.8468909761027227
+Chicago,hurto,Jueves,9,1334,1.065804303887766
+Chicago,hurto,Jueves,10,1466,1.1712661990250863
+Chicago,hurto,Jueves,11,1559,1.2455688978718344
+Chicago,hurto,Jueves,12,2078,1.6602258946617525
+Chicago,hurto,Jueves,13,1713,1.3686077755320414
+Chicago,hurto,Jueves,14,1819,1.4532968731423137
+Chicago,hurto,Jueves,15,1871,1.4948424681964094
+Chicago,hurto,Jueves,16,1869,1.493244560694329
+Chicago,hurto,Jueves,17,1885,1.5060278207109736
+Chicago,hurto,Jueves,18,1866,1.4908476994412079
+Chicago,hurto,Jueves,19,1681,1.3430412554987516
+Chicago,hurto,Jueves,20,1537,1.2279919153489478
+Chicago,hurto,Jueves,21,1218,0.9731256687670908
+Chicago,hurto,Jueves,22,1025,0.8189275948163119
+Chicago,hurto,Jueves,23,863,0.6894970871477827
+Chicago,hurto,Viernes,0,1860,1.486053976934966
+Chicago,hurto,Viernes,1,664,0.530505290690762
+Chicago,hurto,Viernes,2,574,0.4585994530971347
+Chicago,hurto,Viernes,3,567,0.4530067768398526
+Chicago,hurto,Viernes,4,471,0.37630721673998335
+Chicago,hurto,Viernes,5,465,0.3715134942337415
+Chicago,hurto,Viernes,6,542,0.43303293306384494
+Chicago,hurto,Viernes,7,808,0.6455546308405659
+Chicago,hurto,Viernes,8,1098,0.8772512186422542
+Chicago,hurto,Viernes,9,1326,1.0594126738794436
+Chicago,hurto,Viernes,10,1495,1.194435857805255
+Chicago,hurto,Viernes,11,1550,1.2383783141124718
+Chicago,hurto,Viernes,12,2084,1.6650196171679943
+Chicago,hurto,Viernes,13,1814,1.449302104387112
+Chicago,hurto,Viernes,14,1858,1.4844560694328857
+Chicago,hurto,Viernes,15,2057,1.643447865889906
+Chicago,hurto,Viernes,16,1944,1.5531660920223518
+Chicago,hurto,Viernes,17,2084,1.6650196171679943
+Chicago,hurto,Viernes,18,1957,1.5635524907858755
+Chicago,hurto,Viernes,19,1692,1.351829746760195
+Chicago,hurto,Viernes,20,1554,1.241574129116633
+Chicago,hurto,Viernes,21,1354,1.081783378908572
+Chicago,hurto,Viernes,22,1205,0.9627392700035667
+Chicago,hurto,Viernes,23,1028,0.8213244560694328
+Chicago,hurto,Sábado,0,1897,1.5156152657234574
+Chicago,hurto,Sábado,1,995,0.7949589822851029
+Chicago,hurto,Sábado,2,871,0.6958887171561051
+Chicago,hurto,Sábado,3,690,0.55127808821781
+Chicago,hurto,Sábado,4,547,0.4370277018190465
+Chicago,hurto,Sábado,5,470,0.3755082629889431
+Chicago,hurto,Sábado,6,523,0.4178528117940792
+Chicago,hurto,Sábado,7,623,0.4977481868981096
+Chicago,hurto,Sábado,8,885,0.7070740696706693
+Chicago,hurto,Sábado,9,1109,0.8860397099036975
+Chicago,hurto,Sábado,10,1375,1.0985614076804184
+Chicago,hurto,Sábado,11,1502,1.2000285340625372
+Chicago,hurto,Sábado,12,1930,1.5419807395077874
+Chicago,hurto,Sábado,13,1604,1.2815218166686482
+Chicago,hurto,Sábado,14,1799,1.4373177981215075
+Chicago,hurto,Sábado,15,1844,1.4732707169183212
+Chicago,hurto,Sábado,16,1852,1.4796623469266437
+Chicago,hurto,Sábado,17,1833,1.464482225656878
+Chicago,hurto,Sábado,18,1717,1.3718035905362025
+Chicago,hurto,Sábado,19,1587,1.267939602900963
+Chicago,hurto,Sábado,20,1491,1.1912400428010936
+Chicago,hurto,Sábado,21,1259,1.0058827725597432
+Chicago,hurto,Sábado,22,1228,0.9811152062774937
+Chicago,hurto,Sábado,23,1106,0.8836428486505766
+Chicago,hurto,Domingo,0,2003,1.6003043633337295
+Chicago,hurto,Domingo,1,1078,0.8612721436214481
+Chicago,hurto,Domingo,2,944,0.7542123409820473
+Chicago,hurto,Domingo,3,733,0.5856330995125432
+Chicago,hurto,Domingo,4,544,0.4346308405659256
+Chicago,hurto,Domingo,5,454,0.3627250029722982
+Chicago,hurto,Domingo,6,405,0.32357626917132326
+Chicago,hurto,Domingo,7,532,0.4250433955534419
+Chicago,hurto,Domingo,8,838,0.669523243371775
+Chicago,hurto,Domingo,9,1016,0.8117370110569492
+Chicago,hurto,Domingo,10,1194,0.9539507787421234
+Chicago,hurto,Domingo,11,1154,0.9219926287005111
+Chicago,hurto,Domingo,12,1660,1.3262632267269052
+Chicago,hurto,Domingo,13,1406,1.123328973962668
+Chicago,hurto,Domingo,14,1457,1.1640756152657235
+Chicago,hurto,Domingo,15,1581,1.2631458803947213
+Chicago,hurto,Domingo,16,1578,1.2607490191416002
+Chicago,hurto,Domingo,17,1578,1.2607490191416002
+Chicago,hurto,Domingo,18,1487,1.1880442277969325
+Chicago,hurto,Domingo,19,1310,1.0466294138627987
+Chicago,hurto,Domingo,20,1189,0.9499560099869219
+Chicago,hurto,Domingo,21,1055,0.8428962073475211
+Chicago,hurto,Domingo,22,1001,0.7997527047913446
+Chicago,hurto,Domingo,23,802,0.6407609083343241
+Chicago,robo,Lunes,0,378,2.116376724655069
+Chicago,robo,Lunes,1,175,0.9798040391921615
+Chicago,robo,Lunes,2,207,1.158968206358728
+Chicago,robo,Lunes,3,240,1.34373125374925
+Chicago,robo,Lunes,4,248,1.3885222955408918
+Chicago,robo,Lunes,5,173,0.9686062787442511
+Chicago,robo,Lunes,6,139,0.7782443511297741
+Chicago,robo,Lunes,7,156,0.8734253149370126
+Chicago,robo,Lunes,8,155,0.8678264347130574
+Chicago,robo,Lunes,9,168,0.9406118776244752
+Chicago,robo,Lunes,10,143,0.8006398720255948
+Chicago,robo,Lunes,11,159,0.8902219556088783
+Chicago,robo,Lunes,12,184,1.0301939612077584
+Chicago,robo,Lunes,13,164,0.9182163567286543
+Chicago,robo,Lunes,14,153,0.856628674265147
+Chicago,robo,Lunes,15,191,1.0693861227754449
+Chicago,robo,Lunes,16,187,1.046990601879624
+Chicago,robo,Lunes,17,195,1.0917816436712657
+Chicago,robo,Lunes,18,167,0.9350129974005198
+Chicago,robo,Lunes,19,148,0.8286342731453709
+Chicago,robo,Lunes,20,159,0.8902219556088783
+Chicago,robo,Lunes,21,149,0.8342331533693261
+Chicago,robo,Lunes,22,179,1.0021995600879823
+Chicago,robo,Lunes,23,146,0.8174365126974604
+Chicago,robo,Martes,0,351,1.9652069586082783
+Chicago,robo,Martes,1,199,1.1141771645670866
+Chicago,robo,Martes,2,230,1.287742451509698
+Chicago,robo,Martes,3,239,1.3381323735252948
+Chicago,robo,Martes,4,223,1.2485502899420116
+Chicago,robo,Martes,5,161,0.9014197160567887
+Chicago,robo,Martes,6,142,0.7950409918016398
+Chicago,robo,Martes,7,134,0.7502499500099981
+Chicago,robo,Martes,8,162,0.9070185962807439
+Chicago,robo,Martes,9,188,1.0525894821035793
+Chicago,robo,Martes,10,159,0.8902219556088783
+Chicago,robo,Martes,11,137,0.7670465906818636
+Chicago,robo,Martes,12,189,1.0581883623275345
+Chicago,robo,Martes,13,150,0.8398320335932813
+Chicago,robo,Martes,14,178,0.9966006798640272
+Chicago,robo,Martes,15,161,0.9014197160567887
+Chicago,robo,Martes,16,172,0.9630073985202959
+Chicago,robo,Martes,17,188,1.0525894821035793
+Chicago,robo,Martes,18,154,0.8622275544891022
+Chicago,robo,Martes,19,164,0.9182163567286543
+Chicago,robo,Martes,20,157,0.8790241951609679
+Chicago,robo,Martes,21,160,0.8958208358328335
+Chicago,robo,Martes,22,154,0.8622275544891022
+Chicago,robo,Martes,23,137,0.7670465906818636
+Chicago,robo,Miércoles,0,348,1.9484103179364127
+Chicago,robo,Miércoles,1,192,1.0749850029994001
+Chicago,robo,Miércoles,2,211,1.181363727254549
+Chicago,robo,Miércoles,3,249,1.394121175764847
+Chicago,robo,Miércoles,4,253,1.416516696660668
+Chicago,robo,Miércoles,5,181,1.0133973205358928
+Chicago,robo,Miércoles,6,143,0.8006398720255948
+Chicago,robo,Miércoles,7,151,0.8454309138172366
+Chicago,robo,Miércoles,8,146,0.8174365126974604
+Chicago,robo,Miércoles,9,154,0.8622275544891022
+Chicago,robo,Miércoles,10,154,0.8622275544891022
+Chicago,robo,Miércoles,11,121,0.6774645070985803
+Chicago,robo,Miércoles,12,203,1.1365726854629075
+Chicago,robo,Miércoles,13,127,0.7110577884423115
+Chicago,robo,Miércoles,14,162,0.9070185962807439
+Chicago,robo,Miércoles,15,153,0.856628674265147
+Chicago,robo,Miércoles,16,166,0.9294141171765647
+Chicago,robo,Miércoles,17,176,0.9854029194161168
+Chicago,robo,Miércoles,18,168,0.9406118776244752
+Chicago,robo,Miércoles,19,167,0.9350129974005198
+Chicago,robo,Miércoles,20,158,0.884623075384923
+Chicago,robo,Miércoles,21,160,0.8958208358328335
+Chicago,robo,Miércoles,22,177,0.991001799640072
+Chicago,robo,Miércoles,23,149,0.8342331533693261
+Chicago,robo,Jueves,0,349,1.9540091981603678
+Chicago,robo,Jueves,1,176,0.9854029194161168
+Chicago,robo,Jueves,2,209,1.1701659668066386
+Chicago,robo,Jueves,3,260,1.4557088582283544
+Chicago,robo,Jueves,4,248,1.3885222955408918
+Chicago,robo,Jueves,5,201,1.1253749250149971
+Chicago,robo,Jueves,6,140,0.7838432313537294
+Chicago,robo,Jueves,7,130,0.7278544291141772
+Chicago,robo,Jueves,8,151,0.8454309138172366
+Chicago,robo,Jueves,9,148,0.8286342731453709
+Chicago,robo,Jueves,10,165,0.9238152369526094
+Chicago,robo,Jueves,11,151,0.8454309138172366
+Chicago,robo,Jueves,12,213,1.1925614877024595
+Chicago,robo,Jueves,13,152,0.8510297940411917
+Chicago,robo,Jueves,14,184,1.0301939612077584
+Chicago,robo,Jueves,15,201,1.1253749250149971
+Chicago,robo,Jueves,16,179,1.0021995600879823
+Chicago,robo,Jueves,17,215,1.2037592481503698
+Chicago,robo,Jueves,18,174,0.9742051589682064
+Chicago,robo,Jueves,19,161,0.9014197160567887
+Chicago,robo,Jueves,20,154,0.8622275544891022
+Chicago,robo,Jueves,21,151,0.8454309138172366
+Chicago,robo,Jueves,22,183,1.0245950809838031
+Chicago,robo,Jueves,23,127,0.7110577884423115
+Chicago,robo,Viernes,0,313,1.7524495100979804
+Chicago,robo,Viernes,1,154,0.8622275544891022
+Chicago,robo,Viernes,2,260,1.4557088582283544
+Chicago,robo,Viernes,3,241,1.3493301339732053
+Chicago,robo,Viernes,4,260,1.4557088582283544
+Chicago,robo,Viernes,5,163,0.912617476504699
+Chicago,robo,Viernes,6,124,0.6942611477704459
+Chicago,robo,Viernes,7,121,0.6774645070985803
+Chicago,robo,Viernes,8,167,0.9350129974005198
+Chicago,robo,Viernes,9,162,0.9070185962807439
+Chicago,robo,Viernes,10,159,0.8902219556088783
+Chicago,robo,Viernes,11,150,0.8398320335932813
+Chicago,robo,Viernes,12,221,1.2373525294941012
+Chicago,robo,Viernes,13,165,0.9238152369526094
+Chicago,robo,Viernes,14,205,1.1477704459108178
+Chicago,robo,Viernes,15,201,1.1253749250149971
+Chicago,robo,Viernes,16,214,1.1981603679264148
+Chicago,robo,Viernes,17,220,1.231753649270146
+Chicago,robo,Viernes,18,189,1.0581883623275345
+Chicago,robo,Viernes,19,194,1.0861827634473105
+Chicago,robo,Viernes,20,159,0.8902219556088783
+Chicago,robo,Viernes,21,165,0.9238152369526094
+Chicago,robo,Viernes,22,162,0.9070185962807439
+Chicago,robo,Viernes,23,163,0.912617476504699
+Chicago,robo,Sábado,0,374,2.093981203759248
+Chicago,robo,Sábado,1,193,1.0805838832233554
+Chicago,robo,Sábado,2,201,1.1253749250149971
+Chicago,robo,Sábado,3,213,1.1925614877024595
+Chicago,robo,Sábado,4,283,1.5844831033793243
+Chicago,robo,Sábado,5,194,1.0861827634473105
+Chicago,robo,Sábado,6,132,0.7390521895620876
+Chicago,robo,Sábado,7,105,0.587882423515297
+Chicago,robo,Sábado,8,108,0.6046790641871626
+Chicago,robo,Sábado,9,149,0.8342331533693261
+Chicago,robo,Sábado,10,125,0.6998600279944011
+Chicago,robo,Sábado,11,135,0.7558488302339532
+Chicago,robo,Sábado,12,196,1.097380523895221
+Chicago,robo,Sábado,13,130,0.7278544291141772
+Chicago,robo,Sábado,14,172,0.9630073985202959
+Chicago,robo,Sábado,15,181,1.0133973205358928
+Chicago,robo,Sábado,16,166,0.9294141171765647
+Chicago,robo,Sábado,17,183,1.0245950809838031
+Chicago,robo,Sábado,18,182,1.018996200759848
+Chicago,robo,Sábado,19,171,0.9574085182963407
+Chicago,robo,Sábado,20,169,0.9462107578484302
+Chicago,robo,Sábado,21,132,0.7390521895620876
+Chicago,robo,Sábado,22,174,0.9742051589682064
+Chicago,robo,Sábado,23,163,0.912617476504699
+Chicago,robo,Domingo,0,364,2.037992401519696
+Chicago,robo,Domingo,1,204,1.1421715656868627
+Chicago,robo,Domingo,2,199,1.1141771645670866
+Chicago,robo,Domingo,3,241,1.3493301339732053
+Chicago,robo,Domingo,4,252,1.4109178164367127
+Chicago,robo,Domingo,5,176,0.9854029194161168
+Chicago,robo,Domingo,6,105,0.587882423515297
+Chicago,robo,Domingo,7,85,0.47590481903619275
+Chicago,robo,Domingo,8,118,0.6606678664267146
+Chicago,robo,Domingo,9,142,0.7950409918016398
+Chicago,robo,Domingo,10,124,0.6942611477704459
+Chicago,robo,Domingo,11,99,0.5542891421715657
+Chicago,robo,Domingo,12,177,0.991001799640072
+Chicago,robo,Domingo,13,128,0.7166566686662668
+Chicago,robo,Domingo,14,151,0.8454309138172366
+Chicago,robo,Domingo,15,140,0.7838432313537294
+Chicago,robo,Domingo,16,165,0.9238152369526094
+Chicago,robo,Domingo,17,124,0.6942611477704459
+Chicago,robo,Domingo,18,147,0.8230353929214157
+Chicago,robo,Domingo,19,128,0.7166566686662668
+Chicago,robo,Domingo,20,152,0.8510297940411917
+Chicago,robo,Domingo,21,153,0.856628674265147
+Chicago,robo,Domingo,22,162,0.9070185962807439
+Chicago,robo,Domingo,23,164,0.9182163567286543
+Chicago,atraco,Lunes,0,265,1.2052955031540191
+Chicago,atraco,Lunes,1,249,1.1325229444730216
+Chicago,atraco,Lunes,2,236,1.0733952405447111
+Chicago,atraco,Lunes,3,200,0.9096569835124672
+Chicago,atraco,Lunes,4,184,0.8368844248314699
+Chicago,atraco,Lunes,5,242,1.1006849500500853
+Chicago,atraco,Lunes,6,186,0.8459809946665945
+Chicago,atraco,Lunes,7,92,0.4184422124157349
+Chicago,atraco,Lunes,8,119,0.541245905189918
+Chicago,atraco,Lunes,9,119,0.541245905189918
+Chicago,atraco,Lunes,10,170,0.7732084359855972
+Chicago,atraco,Lunes,11,178,0.8095947153260957
+Chicago,atraco,Lunes,12,189,0.8596258494192814
+Chicago,atraco,Lunes,13,219,0.9960743969461516
+Chicago,atraco,Lunes,14,202,0.9187535533475919
+Chicago,atraco,Lunes,15,238,1.082491810379836
+Chicago,atraco,Lunes,16,234,1.0642986707095865
+Chicago,atraco,Lunes,17,249,1.1325229444730216
+Chicago,atraco,Lunes,18,298,1.3553889054335762
+Chicago,atraco,Lunes,19,299,1.3599371903511384
+Chicago,atraco,Lunes,20,334,1.5191271624658202
+Chicago,atraco,Lunes,21,312,1.4190648942794488
+Chicago,atraco,Lunes,22,299,1.3599371903511384
+Chicago,atraco,Lunes,23,272,1.2371334975769552
+Chicago,atraco,Martes,0,276,1.2553266372472047
+Chicago,atraco,Martes,1,170,0.7732084359855972
+Chicago,atraco,Martes,2,175,0.7959498605734088
+Chicago,atraco,Martes,3,159,0.7231773018924114
+Chicago,atraco,Martes,4,215,0.9778812572759022
+Chicago,atraco,Martes,5,203,0.9233018382651542
+Chicago,atraco,Martes,6,160,0.7277255868099737
+Chicago,atraco,Martes,7,104,0.4730216314264829
+Chicago,atraco,Martes,8,104,0.4730216314264829
+Chicago,atraco,Martes,9,151,0.6867910225519126
+Chicago,atraco,Martes,10,138,0.6276633186236024
+Chicago,atraco,Martes,11,182,0.8277878549963451
+Chicago,atraco,Martes,12,168,0.7641118661504724
+Chicago,atraco,Martes,13,201,0.9142052684300296
+Chicago,atraco,Martes,14,212,0.9642364025232152
+Chicago,atraco,Martes,15,231,1.0506538159568997
+Chicago,atraco,Martes,16,216,0.9824295421934646
+Chicago,atraco,Martes,17,231,1.0506538159568997
+Chicago,atraco,Martes,18,267,1.2143920729891438
+Chicago,atraco,Martes,19,258,1.1734575087310826
+Chicago,atraco,Martes,20,286,1.300809486422828
+Chicago,atraco,Martes,21,290,1.3190026260930774
+Chicago,atraco,Martes,22,267,1.2143920729891438
+Chicago,atraco,Martes,23,284,1.2917129165877035
+Chicago,atraco,Miércoles,0,263,1.1961989333188943
+Chicago,atraco,Miércoles,1,187,0.8505292795841567
+Chicago,atraco,Miércoles,2,180,0.8186912851612205
+Chicago,atraco,Miércoles,3,146,0.664049597964101
+Chicago,atraco,Miércoles,4,122,0.554890759942605
+Chicago,atraco,Miércoles,5,152,0.6913393074694751
+Chicago,atraco,Miércoles,6,179,0.8141430002436582
+Chicago,atraco,Miércoles,7,97,0.44118363700354657
+Chicago,atraco,Miércoles,8,106,0.4821182012616076
+Chicago,atraco,Miércoles,9,105,0.4775699163440453
+Chicago,atraco,Miércoles,10,142,0.6458564582938517
+Chicago,atraco,Miércoles,11,174,0.7914015756558465
+Chicago,atraco,Miércoles,12,173,0.786853290738284
+Chicago,atraco,Miércoles,13,187,0.8505292795841567
+Chicago,atraco,Miércoles,14,224,1.0188158215339633
+Chicago,atraco,Miércoles,15,215,0.9778812572759022
+Chicago,atraco,Miércoles,16,218,0.9915261120285892
+Chicago,atraco,Miércoles,17,268,1.218940357906706
+Chicago,atraco,Miércoles,18,245,1.1143298048027723
+Chicago,atraco,Miércoles,19,281,1.2780680618350164
+Chicago,atraco,Miércoles,20,257,1.1689092238135204
+Chicago,atraco,Miércoles,21,303,1.3781303300213879
+Chicago,atraco,Miércoles,22,308,1.4008717546091993
+Chicago,atraco,Miércoles,23,290,1.3190026260930774
+Chicago,atraco,Jueves,0,306,1.3917751847740747
+Chicago,atraco,Jueves,1,205,0.9323984081002787
+Chicago,atraco,Jueves,2,204,0.9278501231827165
+Chicago,atraco,Jueves,3,168,0.7641118661504724
+Chicago,atraco,Jueves,4,145,0.6595013130465387
+Chicago,atraco,Jueves,5,186,0.8459809946665945
+Chicago,atraco,Jueves,6,154,0.7004358773045997
+Chicago,atraco,Jueves,7,102,0.46392506159135827
+Chicago,atraco,Jueves,8,112,0.5094079107669817
+Chicago,atraco,Jueves,9,122,0.554890759942605
+Chicago,atraco,Jueves,10,140,0.636759888458727
+Chicago,atraco,Jueves,11,145,0.6595013130465387
+Chicago,atraco,Jueves,12,211,0.9596881176056529
+Chicago,atraco,Jueves,13,206,0.9369466930178413
+Chicago,atraco,Jueves,14,206,0.9369466930178413
+Chicago,atraco,Jueves,15,206,0.9369466930178413
+Chicago,atraco,Jueves,16,250,1.1370712293905838
+Chicago,atraco,Jueves,17,228,1.0370089612042126
+Chicago,atraco,Jueves,18,264,1.2007472182364567
+Chicago,atraco,Jueves,19,262,1.191650648401332
+Chicago,atraco,Jueves,20,290,1.3190026260930774
+Chicago,atraco,Jueves,21,277,1.259874922164767
+Chicago,atraco,Jueves,22,295,1.341744050680889
+Chicago,atraco,Jueves,23,265,1.2052955031540191
+Chicago,atraco,Viernes,0,336,1.5282237323009449
+Chicago,atraco,Viernes,1,249,1.1325229444730216
+Chicago,atraco,Viernes,2,220,1.0006226818637138
+Chicago,atraco,Viernes,3,218,0.9915261120285892
+Chicago,atraco,Viernes,4,168,0.7641118661504724
+Chicago,atraco,Viernes,5,190,0.8641741343368438
+Chicago,atraco,Viernes,6,148,0.6731461677992258
+Chicago,atraco,Viernes,7,141,0.6413081733762893
+Chicago,atraco,Viernes,8,123,0.5594390448601674
+Chicago,atraco,Viernes,9,114,0.5185044806021063
+Chicago,atraco,Viernes,10,145,0.6595013130465387
+Chicago,atraco,Viernes,11,186,0.8459809946665945
+Chicago,atraco,Viernes,12,194,0.8823672740070931
+Chicago,atraco,Viernes,13,172,0.7823050058207217
+Chicago,atraco,Viernes,14,228,1.0370089612042126
+Chicago,atraco,Viernes,15,225,1.0233641064515255
+Chicago,atraco,Viernes,16,258,1.1734575087310826
+Chicago,atraco,Viernes,17,258,1.1734575087310826
+Chicago,atraco,Viernes,18,286,1.300809486422828
+Chicago,atraco,Viernes,19,274,1.24623006741208
+Chicago,atraco,Viernes,20,281,1.2780680618350164
+Chicago,atraco,Viernes,21,302,1.3735820451038252
+Chicago,atraco,Viernes,22,273,1.2416817824945177
+Chicago,atraco,Viernes,23,313,1.4236131791970112
+Chicago,atraco,Sábado,0,346,1.573706581476568
+Chicago,atraco,Sábado,1,326,1.4827408831253215
+Chicago,atraco,Sábado,2,329,1.4963857378780083
+Chicago,atraco,Sábado,3,273,1.2416817824945177
+Chicago,atraco,Sábado,4,263,1.1961989333188943
+Chicago,atraco,Sábado,5,232,1.0552021008744619
+Chicago,atraco,Sábado,6,230,1.0461055310393372
+Chicago,atraco,Sábado,7,152,0.6913393074694751
+Chicago,atraco,Sábado,8,112,0.5094079107669817
+Chicago,atraco,Sábado,9,122,0.554890759942605
+Chicago,atraco,Sábado,10,160,0.7277255868099737
+Chicago,atraco,Sábado,11,140,0.636759888458727
+Chicago,atraco,Sábado,12,181,0.8232395700787828
+Chicago,atraco,Sábado,13,165,0.7504670113977855
+Chicago,atraco,Sábado,14,187,0.8505292795841567
+Chicago,atraco,Sábado,15,236,1.0733952405447111
+Chicago,atraco,Sábado,16,245,1.1143298048027723
+Chicago,atraco,Sábado,17,248,1.1279746595554594
+Chicago,atraco,Sábado,18,277,1.259874922164767
+Chicago,atraco,Sábado,19,289,1.314454341175515
+Chicago,atraco,Sábado,20,321,1.45999945853751
+Chicago,atraco,Sábado,21,292,1.328099195928202
+Chicago,atraco,Sábado,22,304,1.3826786149389503
+Chicago,atraco,Sábado,23,320,1.4554511736199474
+Chicago,atraco,Domingo,0,348,1.582803151311693
+Chicago,atraco,Domingo,1,345,1.5691582965590058
+Chicago,atraco,Domingo,2,370,1.6828654194980643
+Chicago,atraco,Domingo,3,341,1.5509651568887566
+Chicago,atraco,Domingo,4,279,1.2689714919998918
+Chicago,atraco,Domingo,5,264,1.2007472182364567
+Chicago,atraco,Domingo,6,197,0.8960121287597802
+Chicago,atraco,Domingo,7,154,0.7004358773045997
+Chicago,atraco,Domingo,8,113,0.513956195684544
+Chicago,atraco,Domingo,9,110,0.5003113409318569
+Chicago,atraco,Domingo,10,128,0.582180469447979
+Chicago,atraco,Domingo,11,144,0.6549530281289764
+Chicago,atraco,Domingo,12,166,0.7550152963153478
+Chicago,atraco,Domingo,13,165,0.7504670113977855
+Chicago,atraco,Domingo,14,217,0.9869778271110269
+Chicago,atraco,Domingo,15,221,1.0051709667812763
+Chicago,atraco,Domingo,16,245,1.1143298048027723
+Chicago,atraco,Domingo,17,231,1.0506538159568997
+Chicago,atraco,Domingo,18,267,1.2143920729891438
+Chicago,atraco,Domingo,19,317,1.4418063188672605
+Chicago,atraco,Domingo,20,260,1.1825540785662074
+Chicago,atraco,Domingo,21,304,1.3826786149389503
+Chicago,atraco,Domingo,22,294,1.3371957657633269
+Chicago,atraco,Domingo,23,301,1.369033760186263
+Nueva York,hurto,Lunes,0,3054,0.8348050198421414
+Nueva York,hurto,Lunes,1,1313,0.3589060219557078
+Nueva York,hurto,Lunes,2,1150,0.31435028579517443
+Nueva York,hurto,Lunes,3,1058,0.2892022629315605
+Nueva York,hurto,Lunes,4,929,0.25394036130758
+Nueva York,hurto,Lunes,5,834,0.22797229422015258
+Nueva York,hurto,Lunes,6,1044,0.2853753898870975
+Nueva York,hurto,Lunes,7,2417,0.6606822963190753
+Nueva York,hurto,Lunes,8,4188,1.144781736443644
+Nueva York,hurto,Lunes,9,4778,1.3060571004602985
+Nueva York,hurto,Lunes,10,5370,1.4678791606261625
+Nueva York,hurto,Lunes,11,5231,1.4298837782561369
+Nueva York,hurto,Lunes,12,7175,1.961272435287284
+Nueva York,hurto,Lunes,13,5717,1.5627309425139237
+Nueva York,hurto,Lunes,14,5917,1.6174005574348236
+Nueva York,hurto,Lunes,15,6302,1.722639566157556
+Nueva York,hurto,Lunes,16,6024,1.646648801417505
+Nueva York,hurto,Lunes,17,5885,1.6086534190474797
+Nueva York,hurto,Lunes,18,5481,1.4982207969072618
+Nueva York,hurto,Lunes,19,4782,1.3071504927587168
+Nueva York,hurto,Lunes,20,4257,1.1636427535913543
+Nueva York,hurto,Lunes,21,3158,0.8632332196010095
+Nueva York,hurto,Lunes,22,2388,0.6527552021555448
+Nueva York,hurto,Lunes,23,1802,0.49257323043730805
+Nueva York,hurto,Martes,0,2765,0.7558074262814412
+Nueva York,hurto,Martes,1,1211,0.3310245183460489
+Nueva York,hurto,Martes,2,1088,0.29740270516969547
+Nueva York,hurto,Martes,3,1002,0.2738947707537085
+Nueva York,hurto,Martes,4,872,0.23835952105512356
+Nueva York,hurto,Martes,5,875,0.23917956527893708
+Nueva York,hurto,Martes,6,1038,0.2837353014394705
+Nueva York,hurto,Martes,7,2407,0.6579488155730303
+Nueva York,hurto,Martes,8,4327,1.1827771188136693
+Nueva York,hurto,Martes,9,4639,1.2680617180902731
+Nueva York,hurto,Martes,10,5312,1.4520249722991014
+Nueva York,hurto,Martes,11,5470,1.4952139680866123
+Nueva York,hurto,Martes,12,7361,2.0121151771637207
+Nueva York,hurto,Martes,13,5989,1.6370816188063475
+Nueva York,hurto,Martes,14,6128,1.6750770011763731
+Nueva York,hurto,Martes,15,6461,1.7661019100196713
+Nueva York,hurto,Martes,16,5928,1.6204073862554729
+Nueva York,hurto,Martes,17,6079,1.6616829455207525
+Nueva York,hurto,Martes,18,5728,1.565737771334573
+Nueva York,hurto,Martes,19,4988,1.3634601961272435
+Nueva York,hurto,Martes,20,4171,1.1401348191753675
+Nueva York,hurto,Martes,21,3215,0.8788140598534658
+Nueva York,hurto,Martes,22,2453,0.6705228270048373
+Nueva York,hurto,Martes,23,1938,0.52974856858352
+Nueva York,hurto,Miércoles,0,2634,0.7199988285082517
+Nueva York,hurto,Miércoles,1,1293,0.35343906046361784
+Nueva York,hurto,Miércoles,2,1129,0.30860997622847997
+Nueva York,hurto,Miércoles,3,1016,0.2777216437981715
+Nueva York,hurto,Miércoles,4,884,0.24163969795037754
+Nueva York,hurto,Miércoles,5,815,0.22277868080266708
+Nueva York,hurto,Miércoles,6,1063,0.29056900330458296
+Nueva York,hurto,Miércoles,7,2405,0.6574021194238213
+Nueva York,hurto,Miércoles,8,4364,1.1928909975740358
+Nueva York,hurto,Miércoles,9,4717,1.2893828679094241
+Nueva York,hurto,Miércoles,10,5292,1.4465580108070115
+Nueva York,hurto,Miércoles,11,5381,1.4708859894468118
+Nueva York,hurto,Miércoles,12,7372,2.01512200598437
+Nueva York,hurto,Miércoles,13,5975,1.6332547457618847
+Nueva York,hurto,Miércoles,14,6055,1.6551225917302443
+Nueva York,hurto,Miércoles,15,6548,1.7898831925102627
+Nueva York,hurto,Miércoles,16,6176,1.688197708757389
+Nueva York,hurto,Miércoles,17,6173,1.6873776645335756
+Nueva York,hurto,Miércoles,18,5786,1.5815919596616341
+Nueva York,hurto,Miércoles,19,4938,1.3497927923970188
+Nueva York,hurto,Miércoles,20,4296,1.1743033285009299
+Nueva York,hurto,Miércoles,21,3281,0.8968550327773629
+Nueva York,hurto,Miércoles,22,2520,0.6888371480033387
+Nueva York,hurto,Miércoles,23,1923,0.5256483474644525
+Nueva York,hurto,Jueves,0,2726,0.7451468513718655
+Nueva York,hurto,Jueves,1,1329,0.3632795911493798
+Nueva York,hurto,Jueves,2,1116,0.30505645125862146
+Nueva York,hurto,Jueves,3,1089,0.29767605324429997
+Nueva York,hurto,Jueves,4,965,0.26378089199334204
+Nueva York,hurto,Jueves,5,810,0.2214119404296446
+Nueva York,hurto,Jueves,6,1061,0.29002230715537397
+Nueva York,hurto,Jueves,7,2348,0.6418212791713649
+Nueva York,hurto,Jueves,8,4084,1.116353536684776
+Nueva York,hurto,Jueves,9,4535,1.2396335183314053
+Nueva York,hurto,Jueves,10,5151,1.408015932287777
+Nueva York,hurto,Jueves,11,5193,1.419496551421166
+Nueva York,hurto,Jueves,12,7234,1.9773999716889492
+Nueva York,hurto,Jueves,13,5777,1.5791318269901937
+Nueva York,hurto,Jueves,14,6072,1.659769508998521
+Nueva York,hurto,Jueves,15,6322,1.728106527649646
+Nueva York,hurto,Jueves,16,5857,1.6009996729585534
+Nueva York,hurto,Jueves,17,5819,1.5906124461235824
+Nueva York,hurto,Jueves,18,5523,1.5097014160406506
+Nueva York,hurto,Jueves,19,4758,1.3005901389682086
+Nueva York,hurto,Jueves,20,4231,1.1565357036516373
+Nueva York,hurto,Jueves,21,3169,0.8662400484216589
+Nueva York,hurto,Jueves,22,2478,0.6773565288699497
+Nueva York,hurto,Jueves,23,1953,0.5338487897025875
+Nueva York,hurto,Viernes,0,2873,0.785329018338727
+Nueva York,hurto,Viernes,1,1493,0.4081086753845177
+Nueva York,hurto,Viernes,2,1281,0.35015888356836383
+Nueva York,hurto,Viernes,3,1159,0.3168104184666149
+Nueva York,hurto,Viernes,4,1008,0.27553485920133547
+Nueva York,hurto,Viernes,5,849,0.23207251533922008
+Nueva York,hurto,Viernes,6,1094,0.29904279361732244
+Nueva York,hurto,Viernes,7,2354,0.6434613676189919
+Nueva York,hurto,Viernes,8,4041,1.1045995694767825
+Nueva York,hurto,Viernes,9,4520,1.2355332972123378
+Nueva York,hurto,Viernes,10,5074,1.3869681305432306
+Nueva York,hurto,Viernes,11,5260,1.4378108724196674
+Nueva York,hurto,Viernes,12,7270,1.9872405023747115
+Nueva York,hurto,Viernes,13,5903,1.6135736843903608
+Nueva York,hurto,Viernes,14,6145,1.6797239184446493
+Nueva York,hurto,Viernes,15,6609,1.8065574250611371
+Nueva York,hurto,Viernes,16,6406,1.751067765916424
+Nueva York,hurto,Viernes,17,6279,1.7163525604416523
+Nueva York,hurto,Viernes,18,5706,1.5597241136932742
+Nueva York,hurto,Viernes,19,5048,1.3798610806035136
+Nueva York,hurto,Viernes,20,4485,1.2259661146011802
+Nueva York,hurto,Viernes,21,3384,0.9250098844616264
+Nueva York,hurto,Viernes,22,2735,0.7476069840433062
+Nueva York,hurto,Viernes,23,2306,0.6303406600379758
+Nueva York,hurto,Sábado,0,2672,0.7303860553432228
+Nueva York,hurto,Sábado,1,2000,0.546696149208999
+Nueva York,hurto,Sábado,2,1789,0.4890197054674496
+Nueva York,hurto,Sábado,3,1473,0.40264171389242776
+Nueva York,hurto,Sábado,4,1230,0.33621813176353443
+Nueva York,hurto,Sábado,5,913,0.24956679211390803
+Nueva York,hurto,Sábado,6,873,0.2386328691297281
+Nueva York,hurto,Sábado,7,1666,0.4553978922910962
+Nueva York,hurto,Sábado,8,3257,0.890294678986855
+Nueva York,hurto,Sábado,9,3606,0.9856931570238252
+Nueva York,hurto,Sábado,10,4262,1.165009493964377
+Nueva York,hurto,Sábado,11,4440,1.2136654512439777
+Nueva York,hurto,Sábado,12,6039,1.6507490225365726
+Nueva York,hurto,Sábado,13,4988,1.3634601961272435
+Nueva York,hurto,Sábado,14,5273,1.441364397389526
+Nueva York,hurto,Sábado,15,5627,1.5381296157995188
+Nueva York,hurto,Sábado,16,5309,1.451204928075288
+Nueva York,hurto,Sábado,17,5304,1.4498381877022652
+Nueva York,hurto,Sábado,18,5000,1.3667403730224974
+Nueva York,hurto,Sábado,19,4515,1.2341665568393154
+Nueva York,hurto,Sábado,20,4204,1.1491553056373158
+Nueva York,hurto,Sábado,21,3191,0.8722537060629579
+Nueva York,hurto,Sábado,22,2769,0.7569008185798591
+Nueva York,hurto,Sábado,23,2346,0.6412745830221559
+Nueva York,hurto,Domingo,0,2586,0.7068781209272357
+Nueva York,hurto,Domingo,1,1965,0.5371289665978416
+Nueva York,hurto,Domingo,2,1775,0.48519283242298666
+Nueva York,hurto,Domingo,3,1552,0.42423621178618326
+Nueva York,hurto,Domingo,4,1277,0.34906549126994585
+Nueva York,hurto,Domingo,5,934,0.2553071016806025
+Nueva York,hurto,Domingo,6,888,0.24273309024879555
+Nueva York,hurto,Domingo,7,1662,0.45430449999267813
+Nueva York,hurto,Domingo,8,2926,0.7998164662927656
+Nueva York,hurto,Domingo,9,3161,0.864053263824823
+Nueva York,hurto,Domingo,10,3671,1.0034607818731176
+Nueva York,hurto,Domingo,11,3980,1.087925336925908
+Nueva York,hurto,Domingo,12,5265,1.4391776127926899
+Nueva York,hurto,Domingo,13,4382,1.1978112629169169
+Nueva York,hurto,Domingo,14,4599,1.2571277951060933
+Nueva York,hurto,Domingo,15,5100,1.3940751804829477
+Nueva York,hurto,Domingo,16,4879,1.333665255995353
+Nueva York,hurto,Domingo,17,4841,1.323278029160382
+Nueva York,hurto,Domingo,18,4622,1.2634148008219968
+Nueva York,hurto,Domingo,19,4100,1.120727105878448
+Nueva York,hurto,Domingo,20,3814,1.0425495565415612
+Nueva York,hurto,Domingo,21,2958,0.8085636046801096
+Nueva York,hurto,Domingo,22,2394,0.6543952906031718
+Nueva York,hurto,Domingo,23,1907,0.5212747782707806
+Nueva York,robo,Lunes,0,770,1.1796246648793567
+Nueva York,robo,Lunes,1,707,1.0831099195710456
+Nueva York,robo,Lunes,2,728,1.1152815013404827
+Nueva York,robo,Lunes,3,734,1.1244733818460362
+Nueva York,robo,Lunes,4,666,1.0202987361164304
+Nueva York,robo,Lunes,5,526,0.8058215243201837
+Nueva York,robo,Lunes,6,396,0.6066641133665263
+Nueva York,robo,Lunes,7,366,0.5607047108387591
+Nueva York,robo,Lunes,8,418,0.6403676752202221
+Nueva York,robo,Lunes,9,454,0.6955189582535427
+Nueva York,robo,Lunes,10,450,0.6893910379165071
+Nueva York,robo,Lunes,11,508,0.7782458828035236
+Nueva York,robo,Lunes,12,575,0.8808885484488702
+Nueva York,robo,Lunes,13,540,0.8272692454998085
+Nueva York,robo,Lunes,14,573,0.8778245882803524
+Nueva York,robo,Lunes,15,750,1.1489850631941785
+Nueva York,robo,Lunes,16,693,1.061662198391421
+Nueva York,robo,Lunes,17,915,1.401761777096898
+Nueva York,robo,Lunes,18,891,1.364994255074684
+Nueva York,robo,Lunes,19,920,1.4094216775181923
+Nueva York,robo,Lunes,20,921,1.4109536576024513
+Nueva York,robo,Lunes,21,837,1.2822673305247032
+Nueva York,robo,Lunes,22,831,1.2730754500191497
+Nueva York,robo,Lunes,23,766,1.173496744542321
+Nueva York,robo,Martes,0,707,1.0831099195710456
+Nueva York,robo,Martes,1,699,1.0708540788969745
+Nueva York,robo,Martes,2,691,1.058598238222903
+Nueva York,robo,Martes,3,726,1.1122175411719648
+Nueva York,robo,Martes,4,646,0.9896591344312524
+Nueva York,robo,Martes,5,469,0.7184986595174263
+Nueva York,robo,Martes,6,354,0.5423209498276522
+Nueva York,robo,Martes,7,400,0.6127920337035618
+Nueva York,robo,Martes,8,448,0.6863270777479893
+Nueva York,robo,Martes,9,406,0.6219839142091153
+Nueva York,robo,Martes,10,483,0.739946380697051
+Nueva York,robo,Martes,11,445,0.6817311374952125
+Nueva York,robo,Martes,12,534,0.8180773649942551
+Nueva York,robo,Martes,13,540,0.8272692454998085
+Nueva York,robo,Martes,14,584,0.8946763692072004
+Nueva York,robo,Martes,15,648,0.9927230945997703
+Nueva York,robo,Martes,16,768,1.1765607047108388
+Nueva York,robo,Martes,17,883,1.352738414400613
+Nueva York,robo,Martes,18,912,1.397165836844121
+Nueva York,robo,Martes,19,968,1.4829567215626196
+Nueva York,robo,Martes,20,892,1.366526235158943
+Nueva York,robo,Martes,21,846,1.2960551512830334
+Nueva York,robo,Martes,22,838,1.283799310608962
+Nueva York,robo,Martes,23,706,1.0815779394867866
+Nueva York,robo,Miércoles,0,698,1.0693220988127154
+Nueva York,robo,Miércoles,1,710,1.0877058598238223
+Nueva York,robo,Miércoles,2,741,1.1351972424358483
+Nueva York,robo,Miércoles,3,690,1.0570662581386443
+Nueva York,robo,Miércoles,4,631,0.9666794331673688
+Nueva York,robo,Miércoles,5,461,0.706242818843355
+Nueva York,robo,Miércoles,6,351,0.5377250095748756
+Nueva York,robo,Miércoles,7,385,0.5898123324396783
+Nueva York,robo,Miércoles,8,474,0.7261585599387208
+Nueva York,robo,Miércoles,9,442,0.6771351972424358
+Nueva York,robo,Miércoles,10,471,0.721562619685944
+Nueva York,robo,Miércoles,11,459,0.7031788586748373
+Nueva York,robo,Miércoles,12,595,0.9115281501340482
+Nueva York,robo,Miércoles,13,496,0.7598621217924166
+Nueva York,robo,Miércoles,14,605,0.9268479509766373
+Nueva York,robo,Miércoles,15,750,1.1489850631941785
+Nueva York,robo,Miércoles,16,764,1.1704327843738032
+Nueva York,robo,Miércoles,17,931,1.4262734584450403
+Nueva York,robo,Miércoles,18,941,1.4415932592876293
+Nueva York,robo,Miércoles,19,950,1.4553810800459595
+Nueva York,robo,Miércoles,20,876,1.3420145538108004
+Nueva York,robo,Miércoles,21,824,1.2623515894293376
+Nueva York,robo,Miércoles,22,795,1.2179241669858292
+Nueva York,robo,Miércoles,23,722,1.1060896208349291
+Nueva York,robo,Jueves,0,744,1.1397931826886252
+Nueva York,robo,Jueves,1,686,1.0509383378016086
+Nueva York,robo,Jueves,2,728,1.1152815013404827
+Nueva York,robo,Jueves,3,769,1.1780926847950977
+Nueva York,robo,Jueves,4,663,1.0157027958636538
+Nueva York,robo,Jueves,5,475,0.7276905400229797
+Nueva York,robo,Jueves,6,361,0.5530448104174646
+Nueva York,robo,Jueves,7,353,0.5407889697433933
+Nueva York,robo,Jueves,8,432,0.6618153963998468
+Nueva York,robo,Jueves,9,469,0.7184986595174263
+Nueva York,robo,Jueves,10,476,0.7292225201072386
+Nueva York,robo,Jueves,11,482,0.7384144006127921
+Nueva York,robo,Jueves,12,601,0.9207200306396017
+Nueva York,robo,Jueves,13,486,0.7445423209498276
+Nueva York,robo,Jueves,14,575,0.8808885484488702
+Nueva York,robo,Jueves,15,673,1.0310225967062427
+Nueva York,robo,Jueves,16,799,1.2240520873228649
+Nueva York,robo,Jueves,17,879,1.3466104940635772
+Nueva York,robo,Jueves,18,901,1.3803140559172729
+Nueva York,robo,Jueves,19,905,1.3864419762543088
+Nueva York,robo,Jueves,20,926,1.4186135580237458
+Nueva York,robo,Jueves,21,815,1.2485637686710074
+Nueva York,robo,Jueves,22,876,1.3420145538108004
+Nueva York,robo,Jueves,23,791,1.2117962466487935
+Nueva York,robo,Viernes,0,715,1.0953657602451168
+Nueva York,robo,Viernes,1,705,1.0800459594025278
+Nueva York,robo,Viernes,2,724,1.109153581003447
+Nueva York,robo,Viernes,3,738,1.1306013021830716
+Nueva York,robo,Viernes,4,636,0.9743393335886633
+Nueva York,robo,Viernes,5,481,0.736882420528533
+Nueva York,robo,Viernes,6,321,0.4917656070471084
+Nueva York,robo,Viernes,7,391,0.5990042129452318
+Nueva York,robo,Viernes,8,459,0.7031788586748373
+Nueva York,robo,Viernes,9,458,0.7016468785905783
+Nueva York,robo,Viernes,10,531,0.8134814247414783
+Nueva York,robo,Viernes,11,506,0.7751819226350057
+Nueva York,robo,Viernes,12,674,1.0325545767905018
+Nueva York,robo,Viernes,13,619,0.948295672156262
+Nueva York,robo,Viernes,14,616,0.9436997319034853
+Nueva York,robo,Viernes,15,1000,1.5319800842589046
+Nueva York,robo,Viernes,16,1074,1.6453466104940635
+Nueva York,robo,Viernes,17,1126,1.7250095748755265
+Nueva York,robo,Viernes,18,1096,1.6790501723477593
+Nueva York,robo,Viernes,19,985,1.5090003829950212
+Nueva York,robo,Viernes,20,986,1.51053236307928
+Nueva York,robo,Viernes,21,843,1.2914592110302567
+Nueva York,robo,Viernes,22,879,1.3466104940635772
+Nueva York,robo,Viernes,23,797,1.220988127154347
+Nueva York,robo,Sábado,0,747,1.1443891229414018
+Nueva York,robo,Sábado,1,672,1.029490616621984
+Nueva York,robo,Sábado,2,686,1.0509383378016086
+Nueva York,robo,Sábado,3,724,1.109153581003447
+Nueva York,robo,Sábado,4,716,1.0968977403293758
+Nueva York,robo,Sábado,5,541,0.8288012255840673
+Nueva York,robo,Sábado,6,369,0.5653006510915358
+Nueva York,robo,Sábado,7,290,0.4442742244350823
+Nueva York,robo,Sábado,8,347,0.5315970892378399
+Nueva York,robo,Sábado,9,328,0.5024894676369207
+Nueva York,robo,Sábado,10,428,0.6556874760628112
+Nueva York,robo,Sábado,11,447,0.6847950976637304
+Nueva York,robo,Sábado,12,556,0.851780926847951
+Nueva York,robo,Sábado,13,495,0.7583301417081578
+Nueva York,robo,Sábado,14,574,0.8793565683646113
+Nueva York,robo,Sábado,15,615,0.9421677518192263
+Nueva York,robo,Sábado,16,720,1.1030256606664113
+Nueva York,robo,Sábado,17,801,1.2271160474913825
+Nueva York,robo,Sábado,18,857,1.3129069322098814
+Nueva York,robo,Sábado,19,902,1.3818460360015319
+Nueva York,robo,Sábado,20,868,1.3297587131367292
+Nueva York,robo,Sábado,21,826,1.2654155495978552
+Nueva York,robo,Sábado,22,772,1.1826886250478743
+Nueva York,robo,Sábado,23,785,1.2026043661432402
+Nueva York,robo,Domingo,0,692,1.060130218307162
+Nueva York,robo,Domingo,1,705,1.0800459594025278
+Nueva York,robo,Domingo,2,673,1.0310225967062427
+Nueva York,robo,Domingo,3,701,1.073918039065492
+Nueva York,robo,Domingo,4,655,1.0034469551895826
+Nueva York,robo,Domingo,5,569,0.8716966679433168
+Nueva York,robo,Domingo,6,360,0.5515128303332056
+Nueva York,robo,Domingo,7,275,0.42129452317119875
+Nueva York,robo,Domingo,8,326,0.4994255074684029
+Nueva York,robo,Domingo,9,315,0.48257372654155495
+Nueva York,robo,Domingo,10,355,0.5438529299119111
+Nueva York,robo,Domingo,11,376,0.5760245116813482
+Nueva York,robo,Domingo,12,471,0.721562619685944
+Nueva York,robo,Domingo,13,438,0.6710072769054002
+Nueva York,robo,Domingo,14,500,0.7659900421294523
+Nueva York,robo,Domingo,15,586,0.8977403293757181
+Nueva York,robo,Domingo,16,613,0.9391037916507086
+Nueva York,robo,Domingo,17,700,1.0723860589812333
+Nueva York,robo,Domingo,18,775,1.187284565300651
+Nueva York,robo,Domingo,19,745,1.141325162772884
+Nueva York,robo,Domingo,20,867,1.3282267330524702
+Nueva York,robo,Domingo,21,771,1.1811566449636155
+Nueva York,robo,Domingo,22,867,1.3282267330524702
+Nueva York,robo,Domingo,23,746,1.1428571428571428
+Nueva York,atraco,Lunes,0,444,1.1513243193183924
+Nueva York,atraco,Lunes,1,460,1.1928134839785147
+Nueva York,atraco,Lunes,2,379,0.9827745878866456
+Nueva York,atraco,Lunes,3,376,0.9749953695128728
+Nueva York,atraco,Lunes,4,353,0.9153546953139471
+Nueva York,atraco,Lunes,5,268,0.6949435080570476
+Nueva York,atraco,Lunes,6,167,0.4330431561400259
+Nueva York,atraco,Lunes,7,184,0.4771253935914058
+Nueva York,atraco,Lunes,8,230,0.5964067419892574
+Nueva York,atraco,Lunes,9,234,0.6067790331542878
+Nueva York,atraco,Lunes,10,250,0.64826819781441
+Nueva York,atraco,Lunes,11,298,0.7727356917947767
+Nueva York,atraco,Lunes,12,342,0.886830894610113
+Nueva York,atraco,Lunes,13,394,1.0216706797555104
+Nueva York,atraco,Lunes,14,457,1.1850342656047417
+Nueva York,atraco,Lunes,15,519,1.3458047786627154
+Nueva York,atraco,Lunes,16,546,1.4158177440266715
+Nueva York,atraco,Lunes,17,541,1.4028523800703834
+Nueva York,atraco,Lunes,18,536,1.3898870161140953
+Nueva York,atraco,Lunes,19,552,1.4313761807742176
+Nueva York,atraco,Lunes,20,500,1.29653639562882
+Nueva York,atraco,Lunes,21,529,1.3717355065752916
+Nueva York,atraco,Lunes,22,502,1.3017225412113353
+Nueva York,atraco,Lunes,23,453,1.174661974439711
+Nueva York,atraco,Martes,0,411,1.06575291720689
+Nueva York,atraco,Martes,1,361,0.9360992776440082
+Nueva York,atraco,Martes,2,306,0.7934802741248379
+Nueva York,atraco,Martes,3,295,0.7649564734210039
+Nueva York,atraco,Martes,4,261,0.6767919985182441
+Nueva York,atraco,Martes,5,244,0.6327097610668642
+Nueva York,atraco,Martes,6,151,0.39155399147990366
+Nueva York,atraco,Martes,7,163,0.42267086497499534
+Nueva York,atraco,Martes,8,189,0.49009075754769404
+Nueva York,atraco,Martes,9,200,0.518614558251528
+Nueva York,atraco,Martes,10,291,0.7545841822559733
+Nueva York,atraco,Martes,11,318,0.8245971476199295
+Nueva York,atraco,Martes,12,358,0.9283200592702352
+Nueva York,atraco,Martes,13,414,1.073532135580663
+Nueva York,atraco,Martes,14,484,1.2550472309686977
+Nueva York,atraco,Martes,15,547,1.4184108168179292
+Nueva York,atraco,Martes,16,522,1.3535839970364882
+Nueva York,atraco,Martes,17,469,1.2161511390998334
+Nueva York,atraco,Martes,18,491,1.2731987405075014
+Nueva York,atraco,Martes,19,524,1.3587701426190035
+Nueva York,atraco,Martes,20,522,1.3535839970364882
+Nueva York,atraco,Martes,21,520,1.3483978514539732
+Nueva York,atraco,Martes,22,479,1.2420818670124096
+Nueva York,atraco,Martes,23,432,1.1202074458233007
+Nueva York,atraco,Miércoles,0,431,1.117614373032043
+Nueva York,atraco,Miércoles,1,362,0.9386923504352658
+Nueva York,atraco,Miércoles,2,318,0.8245971476199295
+Nueva York,atraco,Miércoles,3,276,0.7156880903871088
+Nueva York,atraco,Miércoles,4,249,0.6456751250231524
+Nueva York,atraco,Miércoles,5,192,0.4978699759214669
+Nueva York,atraco,Miércoles,6,135,0.35006482681978146
+Nueva York,atraco,Miércoles,7,140,0.36303019077606963
+Nueva York,atraco,Miércoles,8,223,0.5782552324504538
+Nueva York,atraco,Miércoles,9,232,0.6015928875717725
+Nueva York,atraco,Miércoles,10,288,0.7468049638822003
+Nueva York,atraco,Miércoles,11,318,0.8245971476199295
+Nueva York,atraco,Miércoles,12,340,0.8816447490275977
+Nueva York,atraco,Miércoles,13,381,0.9879607334691609
+Nueva York,atraco,Miércoles,14,439,1.138358955362104
+Nueva York,atraco,Miércoles,15,546,1.4158177440266715
+Nueva York,atraco,Miércoles,16,482,1.2498610853861827
+Nueva York,atraco,Miércoles,17,455,1.1798481200222264
+Nueva York,atraco,Miércoles,18,541,1.4028523800703834
+Nueva York,atraco,Miércoles,19,528,1.369142433784034
+Nueva York,atraco,Miércoles,20,492,1.275791813298759
+Nueva York,atraco,Miércoles,21,542,1.4054454528616411
+Nueva York,atraco,Miércoles,22,445,1.15391739210965
+Nueva York,atraco,Miércoles,23,403,1.045008334876829
+Nueva York,atraco,Jueves,0,421,1.0916836451194665
+Nueva York,atraco,Jueves,1,352,0.9127616225226893
+Nueva York,atraco,Jueves,2,302,0.7831079829598073
+Nueva York,atraco,Jueves,3,282,0.7312465271346545
+Nueva York,atraco,Jueves,4,267,0.69235043526579
+Nueva York,atraco,Jueves,5,190,0.4926838303389517
+Nueva York,atraco,Jueves,6,160,0.4148916466012224
+Nueva York,atraco,Jueves,7,167,0.4330431561400259
+Nueva York,atraco,Jueves,8,209,0.5419522133728468
+Nueva York,atraco,Jueves,9,225,0.5834413780329691
+Nueva York,atraco,Jueves,10,304,0.7882941285423226
+Nueva York,atraco,Jueves,11,289,0.7493980366734581
+Nueva York,atraco,Jueves,12,361,0.9360992776440082
+Nueva York,atraco,Jueves,13,367,0.9516577143915541
+Nueva York,atraco,Jueves,14,439,1.138358955362104
+Nueva York,atraco,Jueves,15,531,1.3769216521578072
+Nueva York,atraco,Jueves,16,497,1.2887571772550472
+Nueva York,atraco,Jueves,17,477,1.2368957214298943
+Nueva York,atraco,Jueves,18,477,1.2368957214298943
+Nueva York,atraco,Jueves,19,483,1.2524541581774402
+Nueva York,atraco,Jueves,20,493,1.2783848860900167
+Nueva York,atraco,Jueves,21,460,1.1928134839785147
+Nueva York,atraco,Jueves,22,477,1.2368957214298943
+Nueva York,atraco,Jueves,23,500,1.29653639562882
+Nueva York,atraco,Viernes,0,443,1.1487312465271347
+Nueva York,atraco,Viernes,1,408,1.0579736988331172
+Nueva York,atraco,Viernes,2,388,1.0061122430079645
+Nueva York,atraco,Viernes,3,329,0.8531209483237637
+Nueva York,atraco,Viernes,4,312,0.8090387108723838
+Nueva York,atraco,Viernes,5,244,0.6327097610668642
+Nueva York,atraco,Viernes,6,142,0.36821633635858486
+Nueva York,atraco,Viernes,7,157,0.40711242822744953
+Nueva York,atraco,Viernes,8,219,0.5678829412854233
+Nueva York,atraco,Viernes,9,259,0.6716058529357288
+Nueva York,atraco,Viernes,10,255,0.6612335617706983
+Nueva York,atraco,Viernes,11,313,0.8116317836636414
+Nueva York,atraco,Viernes,12,370,0.9594369327653269
+Nueva York,atraco,Viernes,13,392,1.0164845341729951
+Nueva York,atraco,Viernes,14,468,1.2135580663085757
+Nueva York,atraco,Viernes,15,516,1.3380255602889426
+Nueva York,atraco,Viernes,16,536,1.3898870161140953
+Nueva York,atraco,Viernes,17,519,1.3458047786627154
+Nueva York,atraco,Viernes,18,490,1.2706056677162436
+Nueva York,atraco,Viernes,19,497,1.2887571772550472
+Nueva York,atraco,Viernes,20,552,1.4313761807742176
+Nueva York,atraco,Viernes,21,563,1.4598999814780516
+Nueva York,atraco,Viernes,22,511,1.3250601963326543
+Nueva York,atraco,Viernes,23,516,1.3380255602889426
+Nueva York,atraco,Sábado,0,509,1.3198740507501387
+Nueva York,atraco,Sábado,1,510,1.3224671235413965
+Nueva York,atraco,Sábado,2,565,1.4650861270605666
+Nueva York,atraco,Sábado,3,522,1.3535839970364882
+Nueva York,atraco,Sábado,4,460,1.1928134839785147
+Nueva York,atraco,Sábado,5,337,0.8738655306538248
+Nueva York,atraco,Sábado,6,210,0.5445452861641045
+Nueva York,atraco,Sábado,7,196,0.5082422670864976
+Nueva York,atraco,Sábado,8,203,0.526393776625301
+Nueva York,atraco,Sábado,9,202,0.5238007038340433
+Nueva York,atraco,Sábado,10,252,0.6534543433969253
+Nueva York,atraco,Sábado,11,298,0.7727356917947767
+Nueva York,atraco,Sábado,12,329,0.8531209483237637
+Nueva York,atraco,Sábado,13,344,0.8920170401926283
+Nueva York,atraco,Sábado,14,384,0.9957399518429338
+Nueva York,atraco,Sábado,15,427,1.1072420818670123
+Nueva York,atraco,Sábado,16,450,1.1668827560659383
+Nueva York,atraco,Sábado,17,463,1.2005927023522875
+Nueva York,atraco,Sábado,18,493,1.2783848860900167
+Nueva York,atraco,Sábado,19,492,1.275791813298759
+Nueva York,atraco,Sábado,20,489,1.268012594924986
+Nueva York,atraco,Sábado,21,529,1.3717355065752916
+Nueva York,atraco,Sábado,22,509,1.3198740507501387
+Nueva York,atraco,Sábado,23,525,1.361363215410261
+Nueva York,atraco,Domingo,0,509,1.3198740507501387
+Nueva York,atraco,Domingo,1,543,1.4080385256528987
+Nueva York,atraco,Domingo,2,534,1.38470087053158
+Nueva York,atraco,Domingo,3,500,1.29653639562882
+Nueva York,atraco,Domingo,4,604,1.5662159659196146
+Nueva York,atraco,Domingo,5,379,0.9827745878866456
+Nueva York,atraco,Domingo,6,264,0.684571216892017
+Nueva York,atraco,Domingo,7,199,0.5160214854602704
+Nueva York,atraco,Domingo,8,192,0.4978699759214669
+Nueva York,atraco,Domingo,9,184,0.4771253935914058
+Nueva York,atraco,Domingo,10,249,0.6456751250231524
+Nueva York,atraco,Domingo,11,270,0.7001296536395629
+Nueva York,atraco,Domingo,12,296,0.7675495462122615
+Nueva York,atraco,Domingo,13,327,0.8479348027412484
+Nueva York,atraco,Domingo,14,383,0.9931468790516762
+Nueva York,atraco,Domingo,15,454,1.1772550472309689
+Nueva York,atraco,Domingo,16,426,1.1046490090757548
+Nueva York,atraco,Domingo,17,448,1.161696610483423
+Nueva York,atraco,Domingo,18,449,1.1642896832746805
+Nueva York,atraco,Domingo,19,488,1.2654195221337283
+Nueva York,atraco,Domingo,20,502,1.3017225412113353
+Nueva York,atraco,Domingo,21,569,1.4754584182255972
+Nueva York,atraco,Domingo,22,489,1.268012594924986
+Nueva York,atraco,Domingo,23,479,1.2420818670124096

@@ -1,0 +1,86 @@
+ciudad,archivo,columna,dtype,n_nulos,filas_totales
+Los Angeles,LAPD_Crimes.csv,DR_NO,String,0,1004894
+Los Angeles,LAPD_Crimes.csv,Date Rptd,String,0,1004894
+Los Angeles,LAPD_Crimes.csv,DATE OCC,String,0,1004894
+Los Angeles,LAPD_Crimes.csv,TIME OCC,String,0,1004894
+Los Angeles,LAPD_Crimes.csv,AREA,String,0,1004894
+Los Angeles,LAPD_Crimes.csv,AREA NAME,String,0,1004894
+Los Angeles,LAPD_Crimes.csv,Rpt Dist No,String,0,1004894
+Los Angeles,LAPD_Crimes.csv,Part 1-2,String,0,1004894
+Los Angeles,LAPD_Crimes.csv,Crm Cd,String,0,1004894
+Los Angeles,LAPD_Crimes.csv,Crm Cd Desc,String,0,1004894
+Los Angeles,LAPD_Crimes.csv,Mocodes,String,151598,1004894
+Los Angeles,LAPD_Crimes.csv,Vict Age,String,0,1004894
+Los Angeles,LAPD_Crimes.csv,Vict Sex,String,144631,1004894
+Los Angeles,LAPD_Crimes.csv,Vict Descent,String,144643,1004894
+Los Angeles,LAPD_Crimes.csv,Premis Cd,String,16,1004894
+Los Angeles,LAPD_Crimes.csv,Premis Desc,String,588,1004894
+Los Angeles,LAPD_Crimes.csv,Weapon Used Cd,String,677678,1004894
+Los Angeles,LAPD_Crimes.csv,Weapon Desc,String,677678,1004894
+Los Angeles,LAPD_Crimes.csv,Status,String,1,1004894
+Los Angeles,LAPD_Crimes.csv,Status Desc,String,0,1004894
+Los Angeles,LAPD_Crimes.csv,Crm Cd 1,String,11,1004894
+Los Angeles,LAPD_Crimes.csv,Crm Cd 2,String,935740,1004894
+Los Angeles,LAPD_Crimes.csv,Crm Cd 3,String,1002580,1004894
+Los Angeles,LAPD_Crimes.csv,Crm Cd 4,String,1004830,1004894
+Los Angeles,LAPD_Crimes.csv,LOCATION,String,0,1004894
+Los Angeles,LAPD_Crimes.csv,Cross Street,String,850666,1004894
+Los Angeles,LAPD_Crimes.csv,LAT,String,0,1004894
+Los Angeles,LAPD_Crimes.csv,LON,String,0,1004894
+Chicago,CPD_Crimes.csv,ID,String,0,8563557
+Chicago,CPD_Crimes.csv,Case Number,String,0,8563557
+Chicago,CPD_Crimes.csv,Date,String,0,8563557
+Chicago,CPD_Crimes.csv,Block,String,0,8563557
+Chicago,CPD_Crimes.csv,IUCR,String,0,8563557
+Chicago,CPD_Crimes.csv,Primary Type,String,0,8563557
+Chicago,CPD_Crimes.csv,Description,String,0,8563557
+Chicago,CPD_Crimes.csv,Location Description,String,16110,8563557
+Chicago,CPD_Crimes.csv,Arrest,String,0,8563557
+Chicago,CPD_Crimes.csv,Domestic,String,0,8563557
+Chicago,CPD_Crimes.csv,Beat,String,0,8563557
+Chicago,CPD_Crimes.csv,District,String,47,8563557
+Chicago,CPD_Crimes.csv,Ward,String,614814,8563557
+Chicago,CPD_Crimes.csv,Community Area,String,613725,8563557
+Chicago,CPD_Crimes.csv,FBI Code,String,0,8563557
+Chicago,CPD_Crimes.csv,X Coordinate,String,96687,8563557
+Chicago,CPD_Crimes.csv,Y Coordinate,String,96687,8563557
+Chicago,CPD_Crimes.csv,Year,String,0,8563557
+Chicago,CPD_Crimes.csv,Updated On,String,0,8563557
+Chicago,CPD_Crimes.csv,Latitude,String,96687,8563557
+Chicago,CPD_Crimes.csv,Longitude,String,96687,8563557
+Chicago,CPD_Crimes.csv,Location,String,96687,8563557
+Nueva York,NYPD_Crimes.csv,CMPLNT_NUM,String,0,10071507
+Nueva York,NYPD_Crimes.csv,CMPLNT_FR_DT,String,655,10071507
+Nueva York,NYPD_Crimes.csv,CMPLNT_FR_TM,String,0,10071507
+Nueva York,NYPD_Crimes.csv,CMPLNT_TO_DT,String,1874814,10071507
+Nueva York,NYPD_Crimes.csv,CMPLNT_TO_TM,String,0,10071507
+Nueva York,NYPD_Crimes.csv,ADDR_PCT_CD,String,771,10071507
+Nueva York,NYPD_Crimes.csv,RPT_DT,String,0,10071507
+Nueva York,NYPD_Crimes.csv,KY_CD,String,0,10071507
+Nueva York,NYPD_Crimes.csv,OFNS_DESC,String,0,10071507
+Nueva York,NYPD_Crimes.csv,PD_CD,String,8284,10071507
+Nueva York,NYPD_Crimes.csv,PD_DESC,String,0,10071507
+Nueva York,NYPD_Crimes.csv,CRM_ATPT_CPTD_CD,String,0,10071507
+Nueva York,NYPD_Crimes.csv,LAW_CAT_CD,String,0,10071507
+Nueva York,NYPD_Crimes.csv,BORO_NM,String,0,10071507
+Nueva York,NYPD_Crimes.csv,LOC_OF_OCCUR_DESC,String,234,10071507
+Nueva York,NYPD_Crimes.csv,PREM_TYP_DESC,String,0,10071507
+Nueva York,NYPD_Crimes.csv,JURIS_DESC,String,0,10071507
+Nueva York,NYPD_Crimes.csv,JURISDICTION_CODE,String,0,10071507
+Nueva York,NYPD_Crimes.csv,PARKS_NM,String,0,10071507
+Nueva York,NYPD_Crimes.csv,HADEVELOPT,String,0,10071507
+Nueva York,NYPD_Crimes.csv,HOUSING_PSA,String,541632,10071507
+Nueva York,NYPD_Crimes.csv,X_COORD_CD,String,475,10071507
+Nueva York,NYPD_Crimes.csv,Y_COORD_CD,String,475,10071507
+Nueva York,NYPD_Crimes.csv,SUSP_AGE_GROUP,String,0,10071507
+Nueva York,NYPD_Crimes.csv,SUSP_RACE,String,0,10071507
+Nueva York,NYPD_Crimes.csv,SUSP_SEX,String,0,10071507
+Nueva York,NYPD_Crimes.csv,TRANSIT_DISTRICT,String,9811669,10071507
+Nueva York,NYPD_Crimes.csv,Latitude,String,479,10071507
+Nueva York,NYPD_Crimes.csv,Longitude,String,479,10071507
+Nueva York,NYPD_Crimes.csv,Lat_Lon,String,479,10071507
+Nueva York,NYPD_Crimes.csv,PATROL_BORO,String,0,10071507
+Nueva York,NYPD_Crimes.csv,STATION_NAME,String,0,10071507
+Nueva York,NYPD_Crimes.csv,VIC_AGE_GROUP,String,0,10071507
+Nueva York,NYPD_Crimes.csv,VIC_RACE,String,0,10071507
+Nueva York,NYPD_Crimes.csv,VIC_SEX,String,0,10071507

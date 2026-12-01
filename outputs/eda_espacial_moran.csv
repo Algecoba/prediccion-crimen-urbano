@@ -1,0 +1,10 @@
+ciudad,modalidad,moran_I,p_valor,interpretacion
+Los Angeles,hurto,0.324,0.001,Autocorrelación positiva: valores similares se agrupan espacialmente (clústeres).
+Los Angeles,robo,0.621,0.001,Autocorrelación positiva: valores similares se agrupan espacialmente (clústeres).
+Los Angeles,atraco,0.535,0.001,Autocorrelación positiva: valores similares se agrupan espacialmente (clústeres).
+Chicago,hurto,0.509,0.001,Autocorrelación positiva: valores similares se agrupan espacialmente (clústeres).
+Chicago,robo,0.497,0.001,Autocorrelación positiva: valores similares se agrupan espacialmente (clústeres).
+Chicago,atraco,0.444,0.001,Autocorrelación positiva: valores similares se agrupan espacialmente (clústeres).
+Nueva York,hurto,0.452,0.001,Autocorrelación positiva: valores similares se agrupan espacialmente (clústeres).
+Nueva York,robo,0.674,0.001,Autocorrelación positiva: valores similares se agrupan espacialmente (clústeres).
+Nueva York,atraco,0.639,0.001,Autocorrelación positiva: valores similares se agrupan espacialmente (clústeres).

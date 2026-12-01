@@ -1,0 +1,4 @@
+ciudad,registros_crudos,registros_tras_armonizacion_nibrs,registros_coordenadas_validas,pct_descartado_armonizacion,pct_descartado_coordenadas
+Los Angeles,1004894,381213,380825,62.06,0.1
+Chicago,8563557,2589481,2564227,69.76,0.98
+Nueva York,10071507,3523769,3523518,65.01,0.01

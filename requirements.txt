@@ -1,0 +1,43 @@
+# Dependencias del proyecto (Python 3.11)
+# Instalar con: pip install -r requirements.txt
+
+# --- Procesamiento de datos ---
+polars
+pandas
+numpy
+pyarrow          # requerido por polars.to_pandas()
+
+# --- Geoespacial y estadística ---
+pyproj           # proyección de coordenadas a metros (notebooks 02, 04, 06+)
+scipy            # KDE (notebook 04) y distancia a POI con cKDTree (notebooks 02+)
+statsmodels      # descomposición STL (notebook 03)
+esda             # índice de Moran y Getis-Ord Gi* (notebook 04)
+libpysal         # pesos espaciales para esda (notebook 04)
+
+# --- Reducción dimensional y modelos clásicos ---
+scikit-learn     # PCA, StandardScaler, Random Forest y métricas (notebooks 05, 06+)
+umap-learn       # UMAP (notebook 05)
+xgboost          # notebook 07
+optuna           # búsqueda de hiperparámetros (notebooks 06, 07)
+shap             # interpretabilidad (notebooks 06, 07)
+joblib           # persistencia de modelos (notebooks 06, 07)
+
+# --- Redes neuronales ---
+tensorflow       # LSTM (notebook 08)
+torch            # ST-GCN y Urban-Lorenz-96 (notebooks 09, 10)
+torchdiffeq      # integración ODE de Urban-Lorenz-96 (notebook 10)
+
+# --- Visualización ---
+matplotlib
+seaborn
+plotly
+
+# --- Plataforma web (notebook 14) ---
+streamlit
+streamlit-folium
+folium
+pyngrok          # opcional: túnel para ejecutar la plataforma desde Colab
+
+# --- Entorno de notebooks ---
+jupyter
+ipywidgets       # barras de progreso de tqdm/Optuna en Jupyter

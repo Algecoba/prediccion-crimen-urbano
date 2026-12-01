@@ -1,0 +1,10 @@
+ciudad,modalidad,fuerza_tendencia,fuerza_estacional
+Chicago,atraco,0.466,0.23
+Chicago,hurto,0.752,0.248
+Chicago,robo,0.379,0.163
+Los Angeles,atraco,0.362,0.224
+Los Angeles,hurto,0.256,0.051
+Los Angeles,robo,0.462,0.411
+Nueva York,atraco,0.559,0.251
+Nueva York,hurto,0.779,0.527
+Nueva York,robo,0.622,0.372

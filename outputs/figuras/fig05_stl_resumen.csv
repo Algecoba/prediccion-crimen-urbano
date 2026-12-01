@@ -1,0 +1,4 @@
+ciudad,modalidad,fuerza_tendencia,fuerza_estacional,n_dias
+Nueva York,hurto,0.779,0.527,1461
+Los Angeles,hurto,0.256,0.051,1460
+Chicago,atraco,0.466,0.23,1461

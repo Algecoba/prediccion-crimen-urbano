@@ -1,0 +1,57 @@
+# Datos en bruto (demasiado grandes para el repositorio)
+data/raw/*.csv
+data/raw/*.zip
+data/raw/*.parquet
+
+# Datos derivados (reproducibles con el pipeline)
+data/processed/
+data/features/
+data/panel/
+
+# Modelos: se excluyen los .joblib (RF/XGBoost, 2,4 GB); se conservan .pt y .keras
+outputs/modelos/*.joblib
+# Checkpoints de Lorenz-96 de versiones anteriores (no generaron los resultados finales)
+outputs/modelos/Chicago_atraco_lorenz_ocurrencia.pt
+outputs/modelos/Chicago_atraco_lorenz_v20261006_ocurrencia.parcial.pt
+
+# Caches de inferencia y de ejecucion
+outputs/cache_bloques/
+outputs/cache_franjas/
+notebooks/cache/
+
+# Artefactos de la plataforma
+outputs/plataforma/*.zip
+outputs/plataforma/*.log
+
+# Borrador superado por notebooks/14_plataforma_web.ipynb
+notebooks/12_plataforma_web.ipynb
+
+# Bitacora de desarrollo (resultados preliminares, superados por los finales)
+Reporte_Final_Codigo.docx
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Variables de entorno y secretos
+.env
+*.env
+
+# VS Code
+.vscode/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini

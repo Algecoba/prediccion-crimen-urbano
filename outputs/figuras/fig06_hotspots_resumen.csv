@@ -1,0 +1,19 @@
+figura,ciudad,modalidad,n_celdas,n_hotspots,n_coldspots,n_sin_vecinos,pct_hotspots
+fig06_hotspots_gi_p005,Los Angeles,hurto,4270,302,1021,14,7.07
+fig06_hotspots_gi_p005,Los Angeles,robo,4198,410,987,16,9.77
+fig06_hotspots_gi_p005,Los Angeles,atraco,2767,257,422,48,9.29
+fig06_hotspots_gi_p005,Chicago,hurto,2276,193,585,10,8.48
+fig06_hotspots_gi_p005,Chicago,robo,2053,337,429,7,16.42
+fig06_hotspots_gi_p005,Chicago,atraco,1927,290,455,8,15.05
+fig06_hotspots_gi_p005,Nueva York,hurto,2911,258,804,9,8.86
+fig06_hotspots_gi_p005,Nueva York,robo,2787,533,715,7,19.12
+fig06_hotspots_gi_p005,Nueva York,atraco,2408,385,723,9,15.99
+fig06_hotspots_gi_fdr,Los Angeles,hurto,4270,115,599,14,2.69
+fig06_hotspots_gi_fdr,Los Angeles,robo,4198,91,363,16,2.17
+fig06_hotspots_gi_fdr,Los Angeles,atraco,2767,112,141,48,4.05
+fig06_hotspots_gi_fdr,Chicago,hurto,2276,53,322,10,2.33
+fig06_hotspots_gi_fdr,Chicago,robo,2053,175,238,7,8.52
+fig06_hotspots_gi_fdr,Chicago,atraco,1927,108,252,8,5.6
+fig06_hotspots_gi_fdr,Nueva York,hurto,2911,118,477,9,4.05
+fig06_hotspots_gi_fdr,Nueva York,robo,2787,395,554,7,14.17
+fig06_hotspots_gi_fdr,Nueva York,atraco,2408,264,467,9,10.96
